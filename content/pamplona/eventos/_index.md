@@ -6,31 +6,17 @@ draft: false
 
 Consulta algunos de los próximos eventos y actividades que puedes disfrutar durante tu estancia en Pamplona.
 
-*Información actualizada el 02/12/2026 01:53.*
+*Información actualizada el 03/12/2026 06:49.*
 
 <div class="eventos-lista">
 
 <article class="evento-card">
 
-## Cafeteando - Taller rituales de fin de año - Casa de la Juventud
+## Festival de Remonte - 03/12/2026
 
-<p class="evento-lugar"><strong>Lugar:</strong> Casa de la Juventud del Ayuntamiento de Pamplona</p>
+<p class="evento-lugar"><strong>Lugar:</strong> Frontón Labrit</p>
 
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/02</p>
-
-<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
-Consultar agenda oficial
-</a>
-
-</article>
-
-<article class="evento-card">
-
-## Antzerkia - Verborrea - Gayarre antzokia
-
-<p class="evento-lugar"><strong>Lugar:</strong> Gayarre Antzokia</p>
-
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/02</p>
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/03</p>
 
 <a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
 Consultar agenda oficial
@@ -40,25 +26,11 @@ Consultar agenda oficial
 
 <article class="evento-card">
 
-## Teatro - Verborrea - Teatro Gayarre
+## Erremonte-jaialdia - 2026/12/03
 
-<p class="evento-lugar"><strong>Lugar:</strong> Teatro Gayarre</p>
+<p class="evento-lugar"><strong>Lugar:</strong> Labrit pilotalekua</p>
 
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/02</p>
-
-<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
-Consultar agenda oficial
-</a>
-
-</article>
-
-<article class="evento-card">
-
-## Exposición - Iñaki Pardos y Mikel Okiñena
-
-<p class="evento-lugar"><strong>Lugar:</strong> Galería Ormolu</p>
-
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/02</p>
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/03</p>
 
 <a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
 Consultar agenda oficial
@@ -68,11 +40,53 @@ Consultar agenda oficial
 
 <article class="evento-card">
 
-## Erakusketa - Iñaki Pardos eta Mikel Okiñena
+## Día de Navarra - Conciertos - Federación de coros de Navarra
 
-<p class="evento-lugar"><strong>Lugar:</strong> Ormolu galeria</p>
+<p class="evento-lugar"><strong>Lugar:</strong> Casa Misericordia, Catedral de Santa María de Pamplona</p>
 
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/02</p>
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/03</p>
+
+<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
+Consultar agenda oficial
+</a>
+
+</article>
+
+<article class="evento-card">
+
+## Nafarroaren Eguna - Kontzertua - Carlos Vives - Navarra Arena
+
+<p class="evento-lugar"><strong>Lugar:</strong> Nafarroa Arena</p>
+
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/03</p>
+
+<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
+Consultar agenda oficial
+</a>
+
+</article>
+
+<article class="evento-card">
+
+## Día de Navarra - Concierto - Carlos Vives - Navarra Arena
+
+<p class="evento-lugar"><strong>Lugar:</strong> Navarra Arena</p>
+
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/03</p>
+
+<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
+Consultar agenda oficial
+</a>
+
+</article>
+
+<article class="evento-card">
+
+## Navidad 2026 - Exposición Los Belenes de Baluarte
+
+<p class="evento-lugar"><strong>Lugar:</strong> Baluarte - Palacio de Congresos y Auditorio de Navarra</p>
+
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2027/01/06</p>
 
 <a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
 Consultar agenda oficial
@@ -125,20 +139,6 @@ Consultar agenda oficial
 <p class="evento-lugar"><strong>Lugar:</strong> Mercadillo de Landaben</p>
 
 <p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/06</p>
-
-<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
-Consultar agenda oficial
-</a>
-
-</article>
-
-<article class="evento-card">
-
-## Erakusketa - Jesús Irisarri
-
-<p class="evento-lugar"><strong>Lugar:</strong> El Corte Inglés, - Ámbito Cultural aretoa.</p>
-
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/07</p>
 
 <a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
 Consultar agenda oficial
