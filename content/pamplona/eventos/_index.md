@@ -6,31 +6,17 @@ draft: false
 
 Consulta algunos de los próximos eventos y actividades que puedes disfrutar durante tu estancia en Pamplona.
 
-*Información actualizada el 03/12/2026 06:49.*
+*Información actualizada el 04/12/2026 14:39.*
 
 <div class="eventos-lista">
 
 <article class="evento-card">
 
-## Festival de Remonte - 03/12/2026
+## Ciclo de conciertos - Euskadiko Orkestra - Baluarte - 04/12/26
 
-<p class="evento-lugar"><strong>Lugar:</strong> Frontón Labrit</p>
+<p class="evento-lugar"><strong>Lugar:</strong> Baluarte - Palacio de Congresos y Auditorio de Navarra, - Sala principal.</p>
 
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/03</p>
-
-<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
-Consultar agenda oficial
-</a>
-
-</article>
-
-<article class="evento-card">
-
-## Erremonte-jaialdia - 2026/12/03
-
-<p class="evento-lugar"><strong>Lugar:</strong> Labrit pilotalekua</p>
-
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/03</p>
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/04</p>
 
 <a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
 Consultar agenda oficial
@@ -40,25 +26,11 @@ Consultar agenda oficial
 
 <article class="evento-card">
 
-## Día de Navarra - Conciertos - Federación de coros de Navarra
+## Kontzertu-zikloa - Euskadiko Orkestra - Baluarte - 26/12/04
 
-<p class="evento-lugar"><strong>Lugar:</strong> Casa Misericordia, Catedral de Santa María de Pamplona</p>
+<p class="evento-lugar"><strong>Lugar:</strong> Baluarte Nafarroako Biltzar Jauregia eta Auditoriuma, - Areto nagusia.</p>
 
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/03</p>
-
-<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
-Consultar agenda oficial
-</a>
-
-</article>
-
-<article class="evento-card">
-
-## Nafarroaren Eguna - Kontzertua - Carlos Vives - Navarra Arena
-
-<p class="evento-lugar"><strong>Lugar:</strong> Nafarroa Arena</p>
-
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/03</p>
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/04</p>
 
 <a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
 Consultar agenda oficial
@@ -68,35 +40,7 @@ Consultar agenda oficial
 
 <article class="evento-card">
 
-## Día de Navarra - Concierto - Carlos Vives - Navarra Arena
-
-<p class="evento-lugar"><strong>Lugar:</strong> Navarra Arena</p>
-
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/03</p>
-
-<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
-Consultar agenda oficial
-</a>
-
-</article>
-
-<article class="evento-card">
-
-## Navidad 2026 - Exposición Los Belenes de Baluarte
-
-<p class="evento-lugar"><strong>Lugar:</strong> Baluarte - Palacio de Congresos y Auditorio de Navarra</p>
-
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2027/01/06</p>
-
-<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
-Consultar agenda oficial
-</a>
-
-</article>
-
-<article class="evento-card">
-
-## 2026 Capital de la Pelota Vasca - Visitas guiadas
+## Euskal Pilotaren Hiriburua 2026 - Bisita gidatuak
 
 <p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/05</p>
 
@@ -108,7 +52,7 @@ Consultar agenda oficial
 
 <article class="evento-card">
 
-## Euskal Pilotaren Hiriburua 2026 - Bisita gidatuak
+## 2026 Capital de la Pelota Vasca - Visitas guiadas
 
 <p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/05</p>
 
@@ -139,6 +83,62 @@ Consultar agenda oficial
 <p class="evento-lugar"><strong>Lugar:</strong> Mercadillo de Landaben</p>
 
 <p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/06</p>
+
+<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
+Consultar agenda oficial
+</a>
+
+</article>
+
+<article class="evento-card">
+
+## Erakusketa - Jesús Irisarri
+
+<p class="evento-lugar"><strong>Lugar:</strong> El Corte Inglés, - Ámbito Cultural aretoa.</p>
+
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/07</p>
+
+<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
+Consultar agenda oficial
+</a>
+
+</article>
+
+<article class="evento-card">
+
+## Exposición - Jesús Irisarri
+
+<p class="evento-lugar"><strong>Lugar:</strong> El Corte Inglés, - Sala de Ámbito Cultural.</p>
+
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/07</p>
+
+<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
+Consultar agenda oficial
+</a>
+
+</article>
+
+<article class="evento-card">
+
+## Erakusketa - Pertsonak ahalduntzen, buruak sendatzen - Arrosadiko Civivoxa
+
+<p class="evento-lugar"><strong>Lugar:</strong> Arrosadiko Civivoxa</p>
+
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/12</p>
+
+<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
+Consultar agenda oficial
+</a>
+
+</article>
+
+<article class="evento-card">
+
+## Exposición - Empoderando personas, sanando mentes - Civivox Milagrosa
+
+<p class="evento-lugar"><strong>Lugar:</strong> Civivox Milagrosa</p>
+
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/12</p>
 
 <a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
 Consultar agenda oficial

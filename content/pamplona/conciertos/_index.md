@@ -1,7 +1,7 @@
 ---
 title: "Conciertos y eventos musicales en Pamplona | Agenda 2026-2027"
 description: "Agenda actualizada de conciertos, música clásica, ópera, flamenco, musicales y espectáculos musicales en Baluarte, Pamplona."
-lastmod: "2026-12-03T06:50:11.245899"
+lastmod: "2026-12-04T14:40:42.533822"
 ---
 
 <div class="page-section">
@@ -21,7 +21,7 @@ musicales, coros y otros espectáculos musicales.
 </p>
 
 <p class="actualizacion">
-Última actualización: 03/12/2026 06:50
+Última actualización: 04/12/2026 14:40
 </p>
 
 
@@ -212,6 +212,45 @@ Sala de Cámara
 <a
 class="evento-boton"
 href="https://baluarte.com/es/agenda/evento/ruper-ordorika-y-mugalariak-concierto-12-diciembre-2026"
+target="_blank"
+rel="noopener noreferrer"
+>
+Ver información y entradas
+</a>
+
+</div>
+
+</article>
+
+<article class="evento-card">
+
+<div class="evento-card-content">
+
+<h2>IV Concurso infantil de Villancicos Ya vienen los Reyes Magos</h2>
+
+<div class="evento-datos">
+
+<span class="evento-fecha">
+16 de diciembre de 2026
+</span>
+
+<span class="evento-separador">·</span>
+
+<span class="evento-hora">
+10:00
+</span>
+
+<span class="evento-separador">·</span>
+
+<span class="evento-sala">
+Sala de Cámara
+</span>
+
+</div>
+
+<a
+class="evento-boton"
+href="https://baluarte.com/es/agenda/evento/iv-concurso-infantil-villancicos-16-diciembre-2026"
 target="_blank"
 rel="noopener noreferrer"
 >
@@ -2176,6 +2215,45 @@ Ver información y entradas
 
 <div class="evento-card-content">
 
+<h2>Pantomima Full - Trajes a medida</h2>
+
+<div class="evento-datos">
+
+<span class="evento-fecha">
+24 de abril de 2027
+</span>
+
+<span class="evento-separador">·</span>
+
+<span class="evento-hora">
+20:00
+</span>
+
+<span class="evento-separador">·</span>
+
+<span class="evento-sala">
+Sala Principal
+</span>
+
+</div>
+
+<a
+class="evento-boton"
+href="https://baluarte.com/es/agenda/evento/pantomima-full-trajes-a-medida-24-abril-2027"
+target="_blank"
+rel="noopener noreferrer"
+>
+Ver información y entradas
+</a>
+
+</div>
+
+</article>
+
+<article class="evento-card">
+
+<div class="evento-card-content">
+
 <h2>Orquesta Sinfónica de Navarra</h2>
 
 <div class="evento-datos">
@@ -2669,6 +2747,45 @@ Sala Principal
 <a
 class="evento-boton"
 href="https://baluarte.com/es/agenda/evento/deacon-blue-raintown-40-anniversary-17-septiembre-2027"
+target="_blank"
+rel="noopener noreferrer"
+>
+Ver información y entradas
+</a>
+
+</div>
+
+</article>
+
+<article class="evento-card">
+
+<div class="evento-card-content">
+
+<h2>Arco - 10 motivos para seguir cantando</h2>
+
+<div class="evento-datos">
+
+<span class="evento-fecha">
+16 de octubre de 2027
+</span>
+
+<span class="evento-separador">·</span>
+
+<span class="evento-hora">
+21:00
+</span>
+
+<span class="evento-separador">·</span>
+
+<span class="evento-sala">
+Sala de Cámara
+</span>
+
+</div>
+
+<a
+class="evento-boton"
+href="https://baluarte.com/es/agenda/evento/concierto-arco-10-motivos-para-seguir-cantando-16-octubre-2027"
 target="_blank"
 rel="noopener noreferrer"
 >
