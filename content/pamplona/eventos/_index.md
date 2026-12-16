@@ -6,7 +6,7 @@ draft: false
 
 Consulta algunos de los próximos eventos y actividades que puedes disfrutar durante tu estancia en Pamplona.
 
-*Información actualizada el 16/12/2026 02:08.*
+*Información actualizada el 16/12/2026 16:58.*
 
 <div class="eventos-lista">
 
@@ -43,6 +43,18 @@ Consultar agenda oficial
 ## Lantegia - Collagea -  San Frantziskoko liburutegia
 
 <p class="evento-lugar"><strong>Lugar:</strong> San Frantziskoko Liburutegi Publikoa</p>
+
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/16</p>
+
+<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
+Consultar agenda oficial
+</a>
+
+</article>
+
+<article class="evento-card">
+
+## Navidad 2026 - Ronda de villancicos y chocolatada
 
 <p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/16</p>
 
@@ -127,20 +139,6 @@ Consultar agenda oficial
 ## III Ciclo Cultural Record-Arte
 
 <p class="evento-lugar"><strong>Lugar:</strong> Civivox Condestable</p>
-
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/16</p>
-
-<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
-Consultar agenda oficial
-</a>
-
-</article>
-
-<article class="evento-card">
-
-## Record-Arte III. kultur zikloa
-
-<p class="evento-lugar"><strong>Lugar:</strong> Kondestableko Civivoxa</p>
 
 <p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/16</p>
 
