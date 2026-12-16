@@ -10,7 +10,11 @@ Si vas a asistir a un congreso, simposio o jornada profesional en Baluarte, Pala
 
 En esta página recopilamos automáticamente los próximos congresos y eventos profesionales publicados en la agenda oficial de Baluarte.
 
-*Información actualizada el 29/11/2026 15:24.*
+*Información actualizada el 16/12/2026 02:09.*
+
+## abr 8 - 9 45º Congreso de la Asociación de Imagen Cardiaca 8/04: 11:00 - 20:00 9/04: 8:30 - 15:30 Ver evento
+
+[Ver información oficial del evento](https://baluarte.com/es/agenda/evento/45-congreso-asociacion-imagen-cardiaca-8-9-abril-2027)
 
 ## abr 20 Congreso iConstruccioNA Sala Ciudadela 9:00-18:00 Ver evento
 
@@ -28,9 +32,9 @@ En esta página recopilamos automáticamente los próximos congresos y eventos p
 
 [Ver información oficial del evento](https://baluarte.com/es/agenda/evento/congreso-nacional-geer-2-3-4-junio-2027)
 
-## jun 23 - 25 41 Congreso Nacional de Riegos 9:00 a 18:00 Ver evento
+## jun 23 - 24 41 Congreso Nacional de Riegos 9:00 a 18:00 Ver evento
 
-[Ver información oficial del evento](https://baluarte.com/es/agenda/evento/41-congreso-nacional-de-riegos-23-24-25-junio-2027)
+[Ver información oficial del evento](https://baluarte.com/es/agenda/evento/41-congreso-nacional-de-riegos-23-24-junio-2027)
 
 ## Alojamiento para congresos en Pamplona
 
