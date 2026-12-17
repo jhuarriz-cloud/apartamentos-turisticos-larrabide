@@ -6,31 +6,17 @@ draft: false
 
 Consulta algunos de los próximos eventos y actividades que puedes disfrutar durante tu estancia en Pamplona.
 
-*Información actualizada el 16/12/2026 16:58.*
+*Información actualizada el 17/12/2026 12:55.*
 
 <div class="eventos-lista">
 
 <article class="evento-card">
 
-## Taller - Collage - Biblioteca de San Francisco
+## Tertulia de cine en francés - Biblioteca San Jorge
 
-<p class="evento-lugar"><strong>Lugar:</strong> Biblioteca Pública de San Francisco</p>
+<p class="evento-lugar"><strong>Lugar:</strong> Biblioteca Pública de San Jorge</p>
 
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/16</p>
-
-<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
-Consultar agenda oficial
-</a>
-
-</article>
-
-<article class="evento-card">
-
-## Presentación de libro - Al rescate de Baroja - Biblioteca San Pedro
-
-<p class="evento-lugar"><strong>Lugar:</strong> Biblioteca Pública de San Pedro</p>
-
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/16</p>
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/17</p>
 
 <a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
 Consultar agenda oficial
@@ -40,23 +26,11 @@ Consultar agenda oficial
 
 <article class="evento-card">
 
-## Lantegia - Collagea -  San Frantziskoko liburutegia
+## Club de lectura en euskera - Dublindarra - Biblioteca San Jorge
 
-<p class="evento-lugar"><strong>Lugar:</strong> San Frantziskoko Liburutegi Publikoa</p>
+<p class="evento-lugar"><strong>Lugar:</strong> Biblioteca Pública de San Jorge</p>
 
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/16</p>
-
-<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
-Consultar agenda oficial
-</a>
-
-</article>
-
-<article class="evento-card">
-
-## Navidad 2026 - Ronda de villancicos y chocolatada
-
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/16</p>
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/17</p>
 
 <a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
 Consultar agenda oficial
@@ -66,25 +40,11 @@ Consultar agenda oficial
 
 <article class="evento-card">
 
-## Cuentacuentos en inglés - Once upon a time, that"s the story time - Biblioteca de Navarra
+## Festival de Remonte - 17/12/2026
 
-<p class="evento-lugar"><strong>Lugar:</strong> Biblioteca de Navarra, - Sala infantil.</p>
+<p class="evento-lugar"><strong>Lugar:</strong> Frontón Labrit</p>
 
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/16</p>
-
-<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
-Consultar agenda oficial
-</a>
-
-</article>
-
-<article class="evento-card">
-
-## Conferencia - Meditaciones activas y gestión de emociones: el arte de fluir y disfrutar - Biblioteca de Navarra
-
-<p class="evento-lugar"><strong>Lugar:</strong> Biblioteca de Navarra, - Sala Planta 1.</p>
-
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/16</p>
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/17</p>
 
 <a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
 Consultar agenda oficial
@@ -94,53 +54,95 @@ Consultar agenda oficial
 
 <article class="evento-card">
 
-## Presentación libro - La Partida
+## Lantegia - Bizitxoko, konpondu zure bizikleta - Abendua - Ingurumen Hezkuntzako Museoa
+
+<p class="evento-lugar"><strong>Lugar:</strong> Iruñeko Udaleko Ingurumen Hezkuntzako Museoa</p>
+
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/17</p>
+
+<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
+Consultar agenda oficial
+</a>
+
+</article>
+
+<article class="evento-card">
+
+## Erremonte-jaialdia - 2026/12/17
+
+<p class="evento-lugar"><strong>Lugar:</strong> Labrit pilotalekua</p>
+
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/17</p>
+
+<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
+Consultar agenda oficial
+</a>
+
+</article>
+
+<article class="evento-card">
+
+## Taller - Bizitxoko, repara tu bici - Diciembre - Museo de Educación Ambiental
+
+<p class="evento-lugar"><strong>Lugar:</strong> Museo de Educación Ambiental del Ayuntamiento de Pamplona</p>
+
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/17</p>
+
+<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
+Consultar agenda oficial
+</a>
+
+</article>
+
+<article class="evento-card">
+
+## Concierto - Orquesta Sinfónica de Navarra - Baluarte - 17/12/26
+
+<p class="evento-lugar"><strong>Lugar:</strong> Baluarte - Palacio de Congresos y Auditorio de Navarra</p>
+
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/17</p>
+
+<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
+Consultar agenda oficial
+</a>
+
+</article>
+
+<article class="evento-card">
+
+## Kontzertua - Nafarroako Orkestra Sinfonikoa - Baluarte - 26/12/17
+
+<p class="evento-lugar"><strong>Lugar:</strong> Baluarte Nafarroako Biltzar Jauregia eta Auditoriuma</p>
+
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/17</p>
+
+<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
+Consultar agenda oficial
+</a>
+
+</article>
+
+<article class="evento-card">
+
+## Conferencia - Javier Armentia - Biblioteca de Yamaguchi
+
+<p class="evento-lugar"><strong>Lugar:</strong> Biblioteca Pública de Yamaguchi</p>
+
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/17</p>
+
+<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
+Consultar agenda oficial
+</a>
+
+</article>
+
+<article class="evento-card">
+
+## Conferencia - La inversión a medida
 
 <p class="evento-lugar"><strong>Lugar:</strong> El Corte Inglés, - Sala Ámbito Cultural.</p>
 
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/16</p>
-
-<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
-Consultar agenda oficial
-</a>
-
-</article>
-
-<article class="evento-card">
-
-## Antzerkia - 7 urte (7 urte) - Gayarre antzokia
-
-<p class="evento-lugar"><strong>Lugar:</strong> Gayarre Antzokia</p>
-
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/16</p>
-
-<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
-Consultar agenda oficial
-</a>
-
-</article>
-
-<article class="evento-card">
-
-## Teatro - 7 urte (7 años) - Teatro Gayarre
-
-<p class="evento-lugar"><strong>Lugar:</strong> Teatro Gayarre</p>
-
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/16</p>
-
-<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
-Consultar agenda oficial
-</a>
-
-</article>
-
-<article class="evento-card">
-
-## III Ciclo Cultural Record-Arte
-
-<p class="evento-lugar"><strong>Lugar:</strong> Civivox Condestable</p>
-
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/16</p>
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/17</p>
 
 <a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
 Consultar agenda oficial
