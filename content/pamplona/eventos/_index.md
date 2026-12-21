@@ -6,17 +6,15 @@ draft: false
 
 Consulta algunos de los próximos eventos y actividades que puedes disfrutar durante tu estancia en Pamplona.
 
-*Información actualizada el 17/12/2026 12:55.*
+*Información actualizada el 21/12/2026 14:47.*
 
 <div class="eventos-lista">
 
 <article class="evento-card">
 
-## Tertulia de cine en francés - Biblioteca San Jorge
+## Navidad 2026 - Navidad en la calle - Orfeón Pamplonés
 
-<p class="evento-lugar"><strong>Lugar:</strong> Biblioteca Pública de San Jorge</p>
-
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/17</p>
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/21</p>
 
 <a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
 Consultar agenda oficial
@@ -26,25 +24,11 @@ Consultar agenda oficial
 
 <article class="evento-card">
 
-## Club de lectura en euskera - Dublindarra - Biblioteca San Jorge
+## Danza - El lago de los cisnes - Baluarte
 
-<p class="evento-lugar"><strong>Lugar:</strong> Biblioteca Pública de San Jorge</p>
+<p class="evento-lugar"><strong>Lugar:</strong> Baluarte - Palacio de Congresos y Auditorio de Navarra, - Sala principal.</p>
 
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/17</p>
-
-<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
-Consultar agenda oficial
-</a>
-
-</article>
-
-<article class="evento-card">
-
-## Festival de Remonte - 17/12/2026
-
-<p class="evento-lugar"><strong>Lugar:</strong> Frontón Labrit</p>
-
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/17</p>
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/21</p>
 
 <a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
 Consultar agenda oficial
@@ -54,25 +38,11 @@ Consultar agenda oficial
 
 <article class="evento-card">
 
-## Lantegia - Bizitxoko, konpondu zure bizikleta - Abendua - Ingurumen Hezkuntzako Museoa
+## Encuentro - Piano ma non piano - Civican
 
-<p class="evento-lugar"><strong>Lugar:</strong> Iruñeko Udaleko Ingurumen Hezkuntzako Museoa</p>
+<p class="evento-lugar"><strong>Lugar:</strong> Centro Cultural y de Ocio de Fundación Caja Navarra - Civican, - Auditorio.</p>
 
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/17</p>
-
-<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
-Consultar agenda oficial
-</a>
-
-</article>
-
-<article class="evento-card">
-
-## Erremonte-jaialdia - 2026/12/17
-
-<p class="evento-lugar"><strong>Lugar:</strong> Labrit pilotalekua</p>
-
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/17</p>
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/21</p>
 
 <a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
 Consultar agenda oficial
@@ -82,11 +52,11 @@ Consultar agenda oficial
 
 <article class="evento-card">
 
-## Taller - Bizitxoko, repara tu bici - Diciembre - Museo de Educación Ambiental
+## Presentación de libro - Via-viajera del tiempo. La asombrosa vida de María Luisa Elío
 
-<p class="evento-lugar"><strong>Lugar:</strong> Museo de Educación Ambiental del Ayuntamiento de Pamplona</p>
+<p class="evento-lugar"><strong>Lugar:</strong> Espacio de Memoria y Convivencia - Rozalejo</p>
 
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/17</p>
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/21</p>
 
 <a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
 Consultar agenda oficial
@@ -96,11 +66,11 @@ Consultar agenda oficial
 
 <article class="evento-card">
 
-## Concierto - Orquesta Sinfónica de Navarra - Baluarte - 17/12/26
+## Navidad 2026 - Visitas Escolares a la Exposición Los Belenes - Baluarte
 
 <p class="evento-lugar"><strong>Lugar:</strong> Baluarte - Palacio de Congresos y Auditorio de Navarra</p>
 
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/17</p>
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/22</p>
 
 <a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
 Consultar agenda oficial
@@ -110,11 +80,25 @@ Consultar agenda oficial
 
 <article class="evento-card">
 
-## Kontzertua - Nafarroako Orkestra Sinfonikoa - Baluarte - 26/12/17
+## Navidad 2026 - Visitas escolares a la Exposición Los Belenes - Baluarte
+
+<p class="evento-lugar"><strong>Lugar:</strong> Baluarte - Palacio de Congresos y Auditorio de Navarra</p>
+
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/22</p>
+
+<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
+Consultar agenda oficial
+</a>
+
+</article>
+
+<article class="evento-card">
+
+## Eguberriak 2026 - Ikastetxeen bisitak Jaiotzak erakusketara - Baluarte
 
 <p class="evento-lugar"><strong>Lugar:</strong> Baluarte Nafarroako Biltzar Jauregia eta Auditoriuma</p>
 
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/17</p>
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/22</p>
 
 <a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
 Consultar agenda oficial
@@ -124,11 +108,11 @@ Consultar agenda oficial
 
 <article class="evento-card">
 
-## Conferencia - Javier Armentia - Biblioteca de Yamaguchi
+## Exposición - Joseja Casado
 
-<p class="evento-lugar"><strong>Lugar:</strong> Biblioteca Pública de Yamaguchi</p>
+<p class="evento-lugar"><strong>Lugar:</strong> Centro Cultural y de Ocio de Fundación Caja Navarra - Civican</p>
 
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/17</p>
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/22</p>
 
 <a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
 Consultar agenda oficial
@@ -138,11 +122,25 @@ Consultar agenda oficial
 
 <article class="evento-card">
 
-## Conferencia - La inversión a medida
+## Erakusketa - Joseja Casado
 
-<p class="evento-lugar"><strong>Lugar:</strong> El Corte Inglés, - Sala Ámbito Cultural.</p>
+<p class="evento-lugar"><strong>Lugar:</strong> Nafarroako Kutxa Fundazioaren Kultura eta Aisialdi Zentroa - Civican</p>
 
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/17</p>
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/22</p>
+
+<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
+Consultar agenda oficial
+</a>
+
+</article>
+
+<article class="evento-card">
+
+## Talleres - Regalos Buy-Nothing - Casa de la Juventud
+
+<p class="evento-lugar"><strong>Lugar:</strong> Casa de la Juventud del Ayuntamiento de Pamplona</p>
+
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/23</p>
 
 <a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
 Consultar agenda oficial
