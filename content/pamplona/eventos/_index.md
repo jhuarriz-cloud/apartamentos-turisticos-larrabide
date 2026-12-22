@@ -6,29 +6,17 @@ draft: false
 
 Consulta algunos de los próximos eventos y actividades que puedes disfrutar durante tu estancia en Pamplona.
 
-*Información actualizada el 21/12/2026 14:47.*
+*Información actualizada el 22/12/2026 13:50.*
 
 <div class="eventos-lista">
 
 <article class="evento-card">
 
-## Navidad 2026 - Navidad en la calle - Orfeón Pamplonés
+## Navidad 2026 - Concierto de Navidad - Baluarte
 
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/21</p>
+<p class="evento-lugar"><strong>Lugar:</strong> Baluarte - Palacio de Congresos y Auditorio de Navarra</p>
 
-<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
-Consultar agenda oficial
-</a>
-
-</article>
-
-<article class="evento-card">
-
-## Danza - El lago de los cisnes - Baluarte
-
-<p class="evento-lugar"><strong>Lugar:</strong> Baluarte - Palacio de Congresos y Auditorio de Navarra, - Sala principal.</p>
-
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/21</p>
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/22</p>
 
 <a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
 Consultar agenda oficial
@@ -38,11 +26,11 @@ Consultar agenda oficial
 
 <article class="evento-card">
 
-## Encuentro - Piano ma non piano - Civican
+## Eguberriak 2026 - Eguberrietako kontzertua - Baluarte
 
-<p class="evento-lugar"><strong>Lugar:</strong> Centro Cultural y de Ocio de Fundación Caja Navarra - Civican, - Auditorio.</p>
+<p class="evento-lugar"><strong>Lugar:</strong> Baluarte Nafarroako Biltzar Jauregia eta Auditoriuma</p>
 
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/21</p>
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/22</p>
 
 <a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
 Consultar agenda oficial
@@ -52,11 +40,11 @@ Consultar agenda oficial
 
 <article class="evento-card">
 
-## Presentación de libro - Via-viajera del tiempo. La asombrosa vida de María Luisa Elío
+## Navidad 2026 - Concierto - Voces por la paz - 22/12/26
 
-<p class="evento-lugar"><strong>Lugar:</strong> Espacio de Memoria y Convivencia - Rozalejo</p>
+<p class="evento-lugar"><strong>Lugar:</strong> Parroquia San Saturnino, Hospital Universitario de Navarra (HUN), - Capilla.</p>
 
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/21</p>
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/22</p>
 
 <a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
 Consultar agenda oficial
@@ -136,11 +124,25 @@ Consultar agenda oficial
 
 <article class="evento-card">
 
-## Talleres - Regalos Buy-Nothing - Casa de la Juventud
+## Taller - Descubre la Esgrima - Casa de la Juventud
 
 <p class="evento-lugar"><strong>Lugar:</strong> Casa de la Juventud del Ayuntamiento de Pamplona</p>
 
 <p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/23</p>
+
+<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
+Consultar agenda oficial
+</a>
+
+</article>
+
+<article class="evento-card">
+
+## Exposición - Enfoca Pamplona 2026 - Civivox Condestable
+
+<p class="evento-lugar"><strong>Lugar:</strong> Civivox Condestable</p>
+
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2027/01/17</p>
 
 <a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
 Consultar agenda oficial
