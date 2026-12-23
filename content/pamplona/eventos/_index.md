@@ -6,17 +6,17 @@ draft: false
 
 Consulta algunos de los próximos eventos y actividades que puedes disfrutar durante tu estancia en Pamplona.
 
-*Información actualizada el 22/12/2026 13:50.*
+*Información actualizada el 23/12/2026 13:30.*
 
 <div class="eventos-lista">
 
 <article class="evento-card">
 
-## Navidad 2026 - Concierto de Navidad - Baluarte
+## Concierto - Sinfonietta - Baluarte
 
 <p class="evento-lugar"><strong>Lugar:</strong> Baluarte - Palacio de Congresos y Auditorio de Navarra</p>
 
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/22</p>
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/23</p>
 
 <a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
 Consultar agenda oficial
@@ -26,11 +26,11 @@ Consultar agenda oficial
 
 <article class="evento-card">
 
-## Eguberriak 2026 - Eguberrietako kontzertua - Baluarte
+## Kontzertua - Sinfonietta - Baluarte
 
 <p class="evento-lugar"><strong>Lugar:</strong> Baluarte Nafarroako Biltzar Jauregia eta Auditoriuma</p>
 
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/22</p>
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/23</p>
 
 <a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
 Consultar agenda oficial
@@ -40,25 +40,11 @@ Consultar agenda oficial
 
 <article class="evento-card">
 
-## Navidad 2026 - Concierto - Voces por la paz - 22/12/26
+## Navidad 2026 - Taller infantil - Adornos pamplonicas con la misteriosa Dama de los Fueros
 
-<p class="evento-lugar"><strong>Lugar:</strong> Parroquia San Saturnino, Hospital Universitario de Navarra (HUN), - Capilla.</p>
+<p class="evento-lugar"><strong>Lugar:</strong> El Corte Inglés</p>
 
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/22</p>
-
-<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
-Consultar agenda oficial
-</a>
-
-</article>
-
-<article class="evento-card">
-
-## Navidad 2026 - Visitas Escolares a la Exposición Los Belenes - Baluarte
-
-<p class="evento-lugar"><strong>Lugar:</strong> Baluarte - Palacio de Congresos y Auditorio de Navarra</p>
-
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/22</p>
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/23</p>
 
 <a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
 Consultar agenda oficial
@@ -68,25 +54,11 @@ Consultar agenda oficial
 
 <article class="evento-card">
 
-## Navidad 2026 - Visitas escolares a la Exposición Los Belenes - Baluarte
+## Navidad 2026 - Taller infantil - Tarjeta felicitación pop-up
 
-<p class="evento-lugar"><strong>Lugar:</strong> Baluarte - Palacio de Congresos y Auditorio de Navarra</p>
+<p class="evento-lugar"><strong>Lugar:</strong> El Corte Inglés</p>
 
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/22</p>
-
-<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
-Consultar agenda oficial
-</a>
-
-</article>
-
-<article class="evento-card">
-
-## Eguberriak 2026 - Ikastetxeen bisitak Jaiotzak erakusketara - Baluarte
-
-<p class="evento-lugar"><strong>Lugar:</strong> Baluarte Nafarroako Biltzar Jauregia eta Auditoriuma</p>
-
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/22</p>
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/23</p>
 
 <a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
 Consultar agenda oficial
@@ -96,25 +68,11 @@ Consultar agenda oficial
 
 <article class="evento-card">
 
-## Exposición - Joseja Casado
+## Navidad 2026 - Concierto - Voces por la paz - 23/12/26
 
-<p class="evento-lugar"><strong>Lugar:</strong> Centro Cultural y de Ocio de Fundación Caja Navarra - Civican</p>
+<p class="evento-lugar"><strong>Lugar:</strong> Residencia Geriátrica La Vaguada</p>
 
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/22</p>
-
-<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
-Consultar agenda oficial
-</a>
-
-</article>
-
-<article class="evento-card">
-
-## Erakusketa - Joseja Casado
-
-<p class="evento-lugar"><strong>Lugar:</strong> Nafarroako Kutxa Fundazioaren Kultura eta Aisialdi Zentroa - Civican</p>
-
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/22</p>
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/23</p>
 
 <a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
 Consultar agenda oficial
@@ -138,11 +96,53 @@ Consultar agenda oficial
 
 <article class="evento-card">
 
-## Exposición - Enfoca Pamplona 2026 - Civivox Condestable
+## Talleres - Regalos Buy-Nothing - Casa de la Juventud
 
-<p class="evento-lugar"><strong>Lugar:</strong> Civivox Condestable</p>
+<p class="evento-lugar"><strong>Lugar:</strong> Casa de la Juventud del Ayuntamiento de Pamplona</p>
 
-<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2027/01/17</p>
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/23</p>
+
+<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
+Consultar agenda oficial
+</a>
+
+</article>
+
+<article class="evento-card">
+
+## Navidad 2026 - Carrusel Tiovivo - Barrios
+
+<p class="evento-lugar"><strong>Lugar:</strong> - Paseo de los Enamorados., - Boulevar Iturrama (trasera Civivox Iturrama).</p>
+
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2027/01/04</p>
+
+<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
+Consultar agenda oficial
+</a>
+
+</article>
+
+<article class="evento-card">
+
+## Exposición - Fiesta (1926-2026), Ernest Hemingway - Biblioteca San Francisco
+
+<p class="evento-lugar"><strong>Lugar:</strong> Biblioteca Pública de San Francisco</p>
+
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/29</p>
+
+<a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
+Consultar agenda oficial
+</a>
+
+</article>
+
+<article class="evento-card">
+
+## Erakusketa - "Fiesta" (1926-2026), Ernest Hemingway - San Frantzisko liburutegia
+
+<p class="evento-lugar"><strong>Lugar:</strong> San Frantziskoko Liburutegi Publikoa</p>
+
+<p class="evento-fecha"><strong>Fecha de finalización:</strong> 2026/12/29</p>
 
 <a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">
 Consultar agenda oficial
