@@ -438,3 +438,24 @@
 .evento-card:not(:has(.evento-card-content)) .evento-boton {
     margin-top: 14px;
 }
+
+/* Guía para ciclistas */
+.guia-destacado {
+    background: #fff;
+    border-left: 4px solid #b5884c;
+    border-radius: 12px;
+    padding: 20px 22px;
+    margin: 1rem 0 1.4rem;
+    box-shadow: 0 8px 24px rgba(0,0,0,.06);
+}
+
+.guia-destacado p + p {
+    margin-top: .8rem;
+}
+
+@media (max-width: 600px) {
+    .page-section .container > table {
+        display: block;
+        overflow-x: auto;
+    }
+}
