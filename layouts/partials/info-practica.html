@@ -1,0 +1,19 @@
+{{ if hasPrefix .RelPermalink "/en/" }}
+<h2>Good to know</h2>
+<ul class="services-list">
+    <li>Self check-in with a code. Check-in and check-out times are shown when you book</li>
+    <li>Minimum stay: one night</li>
+    <li>Discounts on longer stays</li>
+    <li>No on-site parking</li>
+    <li>Pets are not allowed</li>
+</ul>
+{{ else }}
+<h2>Información práctica</h2>
+<ul class="services-list">
+    <li>Entrada autónoma con código. El horario de entrada y salida aparece al reservar</li>
+    <li>Estancia mínima: una noche</li>
+    <li>Descuentos en estancias largas</li>
+    <li>Sin plaza de aparcamiento</li>
+    <li>No se admiten mascotas</li>
+</ul>
+{{ end }}

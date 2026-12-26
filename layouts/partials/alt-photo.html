@@ -1,0 +1,12 @@
+{{- $n := path.BaseName .foto -}}
+{{- $z := "Interior" -}}
+{{- if hasPrefix $n "salon" }}{{ $z = "Living room" }}
+{{- else if hasPrefix $n "cocina" }}{{ $z = "Kitchen" }}
+{{- else if findRE "^(dormitorio|habitacion)-01" $n }}{{ $z = "Main bedroom" }}
+{{- else if findRE "^(dormitorio|habitacion)-02" $n }}{{ $z = "Second bedroom" }}
+{{- else if hasPrefix $n "bano" }}{{ $z = "Bathroom" }}
+{{- else if hasPrefix $n "terraza" }}{{ $z = "Terrace" }}
+{{- else if hasPrefix $n "entrada" }}{{ $z = "Entrance" }}
+{{- else if or (hasPrefix $n "hall") (hasPrefix $n "pasillo") }}{{ $z = "Hallway" }}
+{{- end -}}
+{{- return (printf "%s of the %s apartment in Pamplona" $z .name) -}}

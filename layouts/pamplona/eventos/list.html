@@ -1,15 +1,39 @@
 {{ define "main" }}
-
+{{- /* Solo se muestran los eventos cuya fecha de finalización no ha pasado.
+       La web se genera cada día, así que los terminados desaparecen solos. */ -}}
+{{- $hoy := now.Format "2006/01/02" -}}
+{{- $vigentes := slice -}}
+{{- range findRE `(?s)<article class="evento-card">.*?</article>` .RawContent -}}
+  {{- $fin := "" -}}
+  {{- with findRESubmatch `finalización:</strong>\s*(\d{4}/\d{2}/\d{2})` . 1 }}{{ $fin = index . 0 1 }}{{ end -}}
+  {{- if or (eq $fin "") (ge $fin $hoy) }}{{ $vigentes = $vigentes | append . }}{{ end -}}
+{{- end -}}
 <section class="page-section">
-
     <div class="container">
 
         <h1>{{ .Title }}</h1>
 
-        {{ .Content }}
+        {{ if $vigentes }}
+
+        <p class="intro">Consulta algunos de los próximos eventos y actividades que puedes disfrutar durante tu estancia en Pamplona.</p>
+
+        {{ with findRE `Información actualizada el [^*]+` .RawContent 1 }}<p class="actualizacion">{{ index . 0 }}</p>{{ end }}
+
+        <div class="eventos-lista">
+        {{ range $vigentes }}{{ $.RenderString (dict "display" "block") . }}{{ end }}
+        </div>
+
+        {{ else }}
+
+        <p class="intro">Estamos esperando nuevos eventos de la agenda municipal. Mientras tanto, puedes ver la programación en la web del Ayuntamiento o los próximos conciertos en Baluarte.</p>
+
+        <p class="intro">
+            <a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">Ver la agenda oficial</a>
+            <a class="evento-boton" href="/pamplona/conciertos/">Ver conciertos</a>
+        </p>
+
+        {{ end }}
 
     </div>
-
 </section>
-
 {{ end }}

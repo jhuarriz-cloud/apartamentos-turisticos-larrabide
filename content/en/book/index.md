@@ -23,9 +23,9 @@ Our apartments are suitable for:
 
 Our three apartments have different styles and layouts, so you can choose the option that best suits your stay.
 
-- [Boho Chic Apartment](/apartamentos/boho-chic/)
-- [Industrial Apartment](/apartamentos/industrial/)
-- [Nordic Apartment](/apartamentos/nordico/)
+- [Boho Chic Apartment](/en/apartments/boho-chic/)
+- [Industrial Apartment](/en/apartments/industrial/)
+- [Nordic Apartment](/en/apartments/nordic/)
 
 All apartments include a fully equipped kitchen, Wi-Fi, air conditioning and washing machine.
 

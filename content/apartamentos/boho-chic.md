@@ -1,6 +1,7 @@
 ---
 title: "Apartamento turístico Boho Chic en Pamplona"
 description: "Apartamento Boho Chic en Pamplona para 6 personas: 2 dormitorios, terraza, cocina equipada, aire acondicionado y guarda bicicletas seguro."
+traduccion: "/en/apartments/boho-chic/"
 
 draft: false
 

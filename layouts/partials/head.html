@@ -10,6 +10,7 @@
 {{- if le (strings.RuneCount $titulo) 40 }}{{ $titulo = print $titulo $brand }}{{ end -}}
 {{- if .IsHome }}{{ $titulo = "Apartamentos Turísticos en Pamplona | Apartamentos Larrabide" }}{{ end -}}
 {{- $imagen := .Params.hero | default "/images/hero.jpg" -}}
+{{- with .Params.ficha }}{{ $imagen = (site.GetPage .).Params.hero }}{{ end -}}
 <title>{{ $titulo }}</title>
 
 

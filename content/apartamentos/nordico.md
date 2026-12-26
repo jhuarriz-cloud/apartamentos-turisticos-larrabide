@@ -1,6 +1,7 @@
 ---
 title: "Apartamento turístico Nórdico en Pamplona"
 description: "Apartamento Nórdico en Pamplona para 5 personas: 2 dormitorios, terraza, cocina equipada, aire acondicionado y guarda bicicletas seguro."
+traduccion: "/en/apartments/nordic/"
 
 draft: false
 

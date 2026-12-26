@@ -429,3 +429,12 @@
     text-align: left;
     vertical-align: top;
 }
+
+/* Margen interior en las tarjetas de la agenda municipal */
+.evento-card:not(:has(.evento-card-content)) {
+    padding: 22px;
+}
+
+.evento-card:not(:has(.evento-card-content)) .evento-boton {
+    margin-top: 14px;
+}

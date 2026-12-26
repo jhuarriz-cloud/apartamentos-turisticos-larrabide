@@ -1,6 +1,7 @@
 ---
 title: "Apartamento turístico Industrial en Pamplona"
 description: "Apartamento Industrial en Pamplona para 5 personas: 2 dormitorios, terraza, cocina equipada, aire acondicionado y guarda bicicletas seguro."
+traduccion: "/en/apartments/industrial/"
 
 draft: false
 

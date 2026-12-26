@@ -30,7 +30,7 @@ Choose the apartment that best suits your stay.
 
 <p>A warm and welcoming apartment with its own character, designed for a comfortable stay in Pamplona.</p>
 
-<a href="/apartamentos/boho-chic/">Discover the apartment →</a>
+<a href="/en/apartments/boho-chic/">Discover the apartment →</a>
 
 </div>
 
@@ -42,7 +42,7 @@ Choose the apartment that best suits your stay.
 
 <p>A modern apartment with an urban style and comfortable spaces for your stay in Pamplona.</p>
 
-<a href="/apartamentos/industrial/">Discover the apartment →</a>
+<a href="/en/apartments/industrial/">Discover the apartment →</a>
 
 </div>
 
@@ -54,7 +54,7 @@ Choose the apartment that best suits your stay.
 
 <p>A bright and peaceful apartment inspired by Scandinavian design.</p>
 
-<a href="/apartamentos/nordico/">Discover the apartment →</a>
+<a href="/en/apartments/nordic/">Discover the apartment →</a>
 
 </div>
 

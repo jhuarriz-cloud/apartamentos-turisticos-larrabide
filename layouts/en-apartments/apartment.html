@@ -1,0 +1,49 @@
+{{ define "main" }}
+{{ $a := site.GetPage .Params.ficha }}
+<section class="apartment-hero">
+    <div class="container">
+        <h1>{{ .Title }}</h1>
+        <p class="apartment-subtitle">{{ .Description }}</p>
+        {{ partial "img.html" (dict "src" $a.Params.hero "alt" .Title "class" "hero-image" "eager" true) }}
+    </div>
+</section>
+
+<section class="container apartment-info">
+    <h2>At a glance</h2>
+    <div class="info-grid">
+        <article class="info-card"><h3>{{ $a.Params.capacidad }}</h3><p>Guests</p></article>
+        <article class="info-card"><h3>{{ $a.Params.dormitorios }}</h3><p>Bedrooms</p></article>
+        <article class="info-card"><h3>{{ $a.Params.banos }}</h3><p>Bathroom</p></article>
+    </div>
+
+    <h2>Beds</h2>
+    <ul class="bed-list">{{ range .Params.beds }}<li>{{ . }}</li>{{ end }}</ul>
+
+    <h2>Amenities</h2>
+    <ul class="services-list">
+        {{ range slice "Free Wi-Fi" "Air conditioning" "Terrace" "Fully equipped kitchen" "Washing machine" "Dishwasher" "Microwave" "Oven" "Fridge" "Coffee maker" "Flat-screen TV" "Lift" "Iron" "Cot on request" "Secure bicycle storage" }}<li>{{ . }}</li>{{ end }}
+    </ul>
+</section>
+
+<section class="container apartment-info apartment-text">
+    {{ partial "info-practica.html" . }}
+
+    {{ .Content }}
+
+    <p>Navarra tourist registration: {{ $a.Params.registro }}</p>
+
+    <p>
+        {{ with $a.Params.booking }}<a class="button" href="{{ . }}" target="_blank" rel="noopener noreferrer">Book on Booking.com</a>{{ end }}
+        {{ with $a.Params.airbnb }}<a class="button" href="{{ . }}" target="_blank" rel="noopener noreferrer">See on Airbnb</a>{{ end }}
+    </p>
+</section>
+
+<section class="container apartment-gallery">
+    <h2>Gallery</h2>
+    <div class="gallery">
+        {{ range $a.Params.gallery }}
+        {{ partial "img.html" (dict "src" . "alt" (partial "alt-photo.html" (dict "foto" . "name" $.Params.name))) }}
+        {{ end }}
+    </div>
+</section>
+{{ end }}

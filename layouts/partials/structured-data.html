@@ -33,22 +33,24 @@
   {{- $grafo = $grafo | append (dict "@type" "BreadcrumbList" "itemListElement" $migas) -}}
 {{- end -}}
 
-{{- if and .IsPage (eq .Section "apartamentos") -}}
-  {{- $fotos := slice (.Params.hero | absURL) -}}
-  {{- range first 8 .Params.gallery -}}{{- $fotos = $fotos | append (. | absURL) -}}{{- end -}}
+{{- $a := . -}}
+{{- with .Params.ficha }}{{ $a = site.GetPage . }}{{ end -}}
+{{- if and $a.IsPage (eq $a.Section "apartamentos") -}}
+  {{- $fotos := slice ($a.Params.hero | absURL) -}}
+  {{- range first 8 $a.Params.gallery -}}{{- $fotos = $fotos | append (. | absURL) -}}{{- end -}}
   {{- $grafo = $grafo | append (dict
     "@type" "Apartment"
-    "@id" (print .Permalink "#apartment")
+    "@id" (print $a.Permalink "#apartment")
     "name" .Title
     "description" .Description
     "url" .Permalink
     "image" $fotos
-    "identifier" .Params.registro
-    "numberOfBedrooms" .Params.dormitorios
-    "numberOfBathroomsTotal" .Params.banos
-    "occupancy" (dict "@type" "QuantitativeValue" "maxValue" .Params.capacidad)
+    "identifier" $a.Params.registro
+    "numberOfBedrooms" $a.Params.dormitorios
+    "numberOfBathroomsTotal" $a.Params.banos
+    "occupancy" (dict "@type" "QuantitativeValue" "maxValue" $a.Params.capacidad)
     "address" $direccion
     "containedInPlace" (dict "@id" $negocio)
-    "sameAs" (slice .Params.booking)) -}}
+    "sameAs" (slice $a.Params.booking)) -}}
 {{- end -}}
 <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" $grafo | jsonify | safeJS }}</script>

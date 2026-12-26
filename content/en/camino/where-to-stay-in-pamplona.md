@@ -113,7 +113,7 @@ Walking distances include:
 - 🛒 Supermarkets – 3 minutes
 - 🚌 Bus stops – 2 minutes
 - 🎓 Public University of Navarra – 5 minutes
-- 🎤 Navarra Arena – 10 minutes
+- 🎤 Navarra Arena – about 20 minutes
 
 📍 **Google Maps**
 
