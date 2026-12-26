@@ -1,3 +1,5 @@
+import time
+
 import requests
 from bs4 import BeautifulSoup
 from pathlib import Path
@@ -14,14 +16,30 @@ AGENDA_URL = (
 
 AGENDA_OFICIAL_URL = "https://www.pamplona.es/actualidad/eventos"
 
+HEADERS = {"User-Agent": "Mozilla/5.0"}
+
 OUTPUT_FILE = Path("content/pamplona/eventos/_index.md")
+
+
+def descargar(url, intentos=4):
+    """Descarga la página y reintenta si la web falla o tarda."""
+
+    for intento in range(1, intentos + 1):
+        try:
+            r = requests.get(url, headers=HEADERS, timeout=60)
+            r.raise_for_status()
+            return r
+        except requests.RequestException as e:
+            print(f"Intento {intento}/{intentos} fallido: {e}")
+            if intento == intentos:
+                raise
+            time.sleep(15 * intento)
 
 
 def obtener_eventos():
     print("Consultando agenda oficial de Pamplona...")
 
-    r = requests.get(AGENDA_URL, timeout=30)
-    r.raise_for_status()
+    r = descargar(AGENDA_URL)
 
     soup = BeautifulSoup(r.text, "html.parser")
 
