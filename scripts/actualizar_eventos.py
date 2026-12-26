@@ -1,4 +1,6 @@
 import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 from bs4 import BeautifulSoup
 from pathlib import Path
 from urllib.parse import urljoin
@@ -20,7 +22,18 @@ OUTPUT_FILE = Path("content/pamplona/eventos/_index.md")
 def obtener_eventos():
     print("Consultando agenda oficial de Pamplona...")
 
-    r = requests.get(AGENDA_URL, timeout=30)
+    reintentos = Retry(
+        total=3,
+        connect=3,
+        read=3,
+        status=3,
+        backoff_factor=1,
+        status_forcelist=(429, 500, 502, 503, 504),
+        allowed_methods=frozenset({"GET"}),
+    )
+    with requests.Session() as session:
+        session.mount("https://", HTTPAdapter(max_retries=reintentos))
+        r = session.get(AGENDA_URL, timeout=(10, 30))
     r.raise_for_status()
 
     soup = BeautifulSoup(r.text, "html.parser")
