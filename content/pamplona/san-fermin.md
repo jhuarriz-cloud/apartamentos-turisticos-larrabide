@@ -185,8 +185,8 @@ Desde nuestros apartamentos puedes desplazarte hasta el centro de Pamplona y des
 </p>
 
 <p>
-<a class="evento-boton" href="/apartamentos/">
-Ver nuestros apartamentos turísticos en Pamplona
+<a class="evento-boton" href="/pamplona/dormir-en-san-fermin/">
+Dónde dormir en San Fermín
 </a>
 </p>
 
