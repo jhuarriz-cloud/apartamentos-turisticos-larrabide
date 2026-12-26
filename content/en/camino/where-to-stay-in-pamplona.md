@@ -1,6 +1,7 @@
 ---
 title: "Where to Stay in Pamplona on the Camino de Santiago"
 description: "Where to stay in Pamplona on the Camino de Santiago: apartments with washing machine, air conditioning and secure bike storage, 15 minutes from the Old Town."
+traduccion: "/pamplona/camino-de-santiago/"
 ---
 
 

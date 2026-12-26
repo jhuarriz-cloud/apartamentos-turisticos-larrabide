@@ -402,3 +402,30 @@
         grid-template-columns: 1fr;
     }
 }
+
+/* Aire entre párrafos, listas y apartados en las guías */
+.page-section .container > p,
+.page-section .container > ul,
+.page-section .container > table {
+    margin-bottom: 1.1rem;
+}
+
+.page-section .container > ul {
+    padding-left: 1.3rem;
+}
+
+.page-section .container > h2 {
+    margin: 2.4rem 0 .8rem;
+    line-height: 1.3;
+}
+
+.page-section .container > h3 {
+    margin: 1.6rem 0 .6rem;
+}
+
+.page-section .container > table th,
+.page-section .container > table td {
+    padding: 8px 12px 8px 0;
+    text-align: left;
+    vertical-align: top;
+}
