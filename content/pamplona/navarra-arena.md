@@ -8,6 +8,8 @@ draft: false
 
 ¿Vienes a un concierto, un partido o un congreso en **Navarra Arena**? Desde Apartamentos Turísticos Larrabide puedes ir y volver **andando, en unos 20 minutos**, sin buscar aparcamiento ni taxi a la salida.
 
+**Próxima gran cita:** los [Premios Goya, el 6 de febrero de 2027](/pamplona/premios-goya-2027/).
+
 ## Por qué alojarte aquí si vienes a un evento
 
 - **Cabe todo el grupo:** cada apartamento es para 5 o 6 personas.
