@@ -1,6 +1,6 @@
 ---
-title: "Apartamento turístico Nórdico en Pamplona | Apartamentos Larrabide"
-description: "Apartamento turístico de estilo nórdico en Pamplona para hasta 5 personas, con 2 dormitorios, terraza, cocina equipada y guarda bicicletas seguro. Ideal para familias, viajes de trabajo, congresos, eventos y cicloturismo."
+title: "Apartamento turístico Nórdico en Pamplona"
+description: "Apartamento Nórdico en Pamplona para 5 personas: 2 dormitorios, terraza, cocina equipada, aire acondicionado y guarda bicicletas seguro."
 
 draft: false
 

@@ -1,6 +1,6 @@
 ---
-title: "Apartamento turístico Boho Chic en Pamplona | Apartamentos Larrabide"
-description: "Apartamento turístico Boho Chic en Pamplona para hasta 6 personas, con 2 dormitorios, terraza, cocina equipada y guarda bicicletas seguro. Ideal para familias, grupos, viajes de trabajo y cicloturismo."
+title: "Apartamento turístico Boho Chic en Pamplona"
+description: "Apartamento Boho Chic en Pamplona para 6 personas: 2 dormitorios, terraza, cocina equipada, aire acondicionado y guarda bicicletas seguro."
 
 draft: false
 
@@ -76,6 +76,6 @@ gallery:
 
 El Apartamento Larrabide Boho Chic destaca por su ambiente acogedor y su decoración contemporánea, ofreciendo un espacio amplio y confortable para disfrutar de Pamplona.
 
-Con capacidad para hasta seis personas, dispone de dos dormitorios, un salón con dos sofás cama, cocina completamente equipada, baño completo y terraza. Es una opción ideal para familias, grupos de amigos y estancias profesionales.
+Con capacidad para hasta seis personas, dispone de dos dormitorios, un salón con sofá cama, cocina completamente equipada, baño completo y terraza. Es una opción ideal para familias, grupos de amigos y estancias profesionales.
 
 Su excelente ubicación permite acceder cómodamente al centro histórico, al Palacio de Congresos Baluarte, al Navarra Arena y a los principales puntos de interés de la ciudad.

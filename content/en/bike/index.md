@@ -1,8 +1,8 @@
 ---
-title: "Best Bike Friendly Accommodation in Pamplona | Secure Indoor Bike Storage"
-description: "Looking for the best bike friendly accommodation in Pamplona? Discover secure indoor bicycle storage, fully equipped apartments, washing machine, air conditioning and the ideal location for cycling holidays in Navarra and the Camino de Santiago."
+title: "Bike-Friendly Accommodation in Pamplona"
+description: "Bike-friendly apartments in Pamplona with secure indoor bike storage, private washing machine, kitchen and air conditioning. A base for cycling in Navarra."
 
-hero: "/images/bike/bike-friendly-pamplona.webp"
+hero: "/images/bike.webp"
 
 aliases: []
 
@@ -42,7 +42,7 @@ Whether you are planning a weekend cycling break or a longer holiday in Navarra,
 
 ---
 
-# Why cyclists choose our apartments
+## Why cyclists choose our apartments
 
 Cyclists have very different priorities from ordinary travellers.
 
@@ -52,7 +52,7 @@ At Apartamentos Turísticos Larrabide, every apartment has been designed to prov
 
 ---
 
-## Secure indoor bicycle storage
+### Secure indoor bicycle storage
 
 For many cyclists, the bicycle is their most valuable possession.
 
@@ -66,7 +66,7 @@ Instead of worrying about where to leave your bicycle, you can relax knowing it 
 
 ---
 
-## A fully equipped kitchen
+### A fully equipped kitchen
 
 Cyclists often prefer preparing at least one meal themselves.
 
@@ -78,7 +78,7 @@ Having your own kitchen is one of the main advantages of staying in an apartment
 
 ---
 
-## Private washing machine
+### Private washing machine
 
 After a long day on the bike, clean cycling clothes quickly become essential.
 
@@ -90,7 +90,7 @@ Fresh cycling kit every morning makes every stage more enjoyable.
 
 ---
 
-## Air conditioning throughout the apartment
+### Air conditioning throughout the apartment
 
 Summer temperatures in northern Spain can be surprisingly warm.
 
@@ -102,7 +102,7 @@ Good recovery starts with a comfortable environment.
 
 ---
 
-## Comfortable beds for proper recovery
+### Comfortable beds for proper recovery
 
 Recovery is one of the most important parts of any cycling holiday.
 
@@ -112,7 +112,7 @@ Many guests tell us that sleeping well after demanding stages is one of the reas
 
 ---
 
-## Quiet location close to the city centre
+### Quiet location close to the city centre
 
 Our apartments are located in a peaceful residential neighbourhood, allowing guests to enjoy a quiet night's sleep while remaining within easy reach of Pamplona's historic centre.
 
@@ -122,7 +122,7 @@ For cyclists, this combination of accessibility and peace is particularly valuab
 
 ---
 
-# Explore Navarra by bike from Pamplona
+## Explore Navarra by bike from Pamplona
 
 Pamplona is not only a convenient overnight stop. It is also one of the best bases for discovering the incredible variety of cycling routes that Navarra has to offer.
 
@@ -132,7 +132,7 @@ Whether you enjoy challenging road climbs, quiet gravel tracks or multi-day bike
 
 ---
 
-## Cycling the Camino de Santiago
+### Cycling the Camino de Santiago
 
 Pamplona is one of the best-known stops on the French Way of the Camino de Santiago.
 
@@ -146,7 +146,7 @@ If you are cycling the Camino, you may also enjoy our complete guide:
 
 ---
 
-## Ride into the Pyrenees
+### Ride into the Pyrenees
 
 The western Pyrenees are one of Europe's classic cycling destinations.
 
@@ -165,7 +165,7 @@ These routes combine demanding ascents with breathtaking scenery and quiet roads
 
 ---
 
-## Discover the Irati Forest
+### Discover the Irati Forest
 
 The Irati Forest is one of the largest beech and fir forests in Europe.
 
@@ -175,7 +175,7 @@ Autumn is especially spectacular, although the area offers excellent riding cond
 
 ---
 
-## Explore the Baztan Valley
+### Explore the Baztan Valley
 
 The Baztan Valley offers gentle climbs, traditional Basque villages and beautiful green landscapes.
 
@@ -185,7 +185,7 @@ The combination of rolling hills, historic architecture and excellent local cuis
 
 ---
 
-## The unique landscapes of Bardenas Reales
+### The unique landscapes of Bardenas Reales
 
 For something completely different, head south towards the Bardenas Reales Natural Park.
 
@@ -195,7 +195,7 @@ Its quiet roads and wide-open landscapes make it an unforgettable destination fo
 
 ---
 
-## Road cycling, gravel and bikepacking
+### Road cycling, gravel and bikepacking
 
 Navarra is one of the few regions where different styles of cycling can be enjoyed within a short distance.
 
@@ -209,7 +209,7 @@ Whatever your preferred style of riding, Pamplona is an ideal starting point.
 
 ---
 
-## Why stay several nights?
+### Why stay several nights?
 
 Many cyclists initially plan to stay just one night before deciding to extend their visit.
 
@@ -221,7 +221,7 @@ For many visitors, this results in a far more relaxing and rewarding cycling hol
 
 ---
 
-# Why choose an apartment instead of a hotel?
+## Why choose an apartment instead of a hotel?
 
 Hotels certainly have their advantages, but many cyclists discover that a fully equipped apartment offers a much more comfortable experience, especially during longer cycling holidays.
 
@@ -233,69 +233,69 @@ For riders travelling through northern Spain or completing the Camino de Santiag
 
 ---
 
-# Frequently Asked Questions
+## Frequently Asked Questions
 
-## Is the accommodation suitable for road cyclists?
+### Is the accommodation suitable for road cyclists?
 
 Absolutely. Many of our guests travel with high-end carbon road bikes and appreciate the secure indoor bicycle storage.
 
 ---
 
-## Can I safely store an expensive bicycle?
+### Can I safely store an expensive bicycle?
 
 Yes. We provide secure indoor bicycle storage where your bicycle is protected from weather and theft.
 
 ---
 
-## Do you accept gravel bikes and mountain bikes?
+### Do you accept gravel bikes and mountain bikes?
 
 Yes. Our storage facilities are suitable for road bikes, gravel bikes, mountain bikes, touring bicycles and e-bikes.
 
 ---
 
-## Is there somewhere to wash cycling clothes?
+### Is there somewhere to wash cycling clothes?
 
 Every apartment includes its own private washing machine, allowing you to wash your cycling kit whenever you need.
 
 ---
 
-## Can I prepare my own meals?
+### Can I prepare my own meals?
 
 Yes. Every apartment has a fully equipped kitchen with everything you need to cook breakfast, lunch or dinner.
 
 ---
 
-## Is there air conditioning?
+### Is there air conditioning?
 
 Yes. All apartments are fully air conditioned, providing a comfortable environment during the warmer months.
 
 ---
 
-## Is the accommodation close to the Camino de Santiago?
+### Is the accommodation close to the Camino de Santiago?
 
 Yes. Our location provides convenient access to the Camino while also allowing guests to enjoy a peaceful residential neighbourhood.
 
 ---
 
-## Can I stay for several nights?
+### Can I stay for several nights?
 
 Of course. Many cyclists use Pamplona as a base for exploring different parts of Navarra over several days.
 
 ---
 
-## Are supermarkets and restaurants nearby?
+### Are supermarkets and restaurants nearby?
 
 Yes. Several supermarkets, cafés and restaurants are within easy walking distance of the apartments.
 
 ---
 
-## Is there lift access?
+### Is there lift access?
 
 Yes. The building has a lift, making it easier to carry luggage and cycling equipment.
 
 ---
 
-# Find us in Pamplona
+## Find us in Pamplona
 
 Our apartments are located at:
 
@@ -306,13 +306,13 @@ Spain
 
 📍 Google Maps:
 
-https://maps.app.goo.gl/2n5KXxqY9M4p1R1f9
+[See the location on Google Maps](https://maps.app.goo.gl/2n5KXxqY9M4p1R1f9)
 
 Our location offers the perfect balance between a quiet residential environment and quick access to Pamplona's historic centre, supermarkets, restaurants and the main roads leading towards the Pyrenees, Roncesvalles and the rest of Navarra.
 
 ---
 
-# Book your cycling stay
+## Book your cycling stay
 
 Whether you are cycling the Camino de Santiago, exploring the Pyrenees, enjoying a bikepacking adventure or discovering Navarra's spectacular landscapes, Apartamentos Turísticos Larrabide offers everything cyclists need for a comfortable stay.
 

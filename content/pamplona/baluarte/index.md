@@ -1,6 +1,8 @@
 ---
 title: "Apartamentos cerca del Palacio de Congresos Baluarte en Pamplona"
-description: "Apartamentos turísticos cerca del Palacio de Congresos y Auditorio de Navarra Baluarte, en Pamplona. Una ubicación cómoda para congresos, eventos, reuniones y viajes de trabajo."
+description: "Apartamentos turísticos para asistir a congresos y eventos en Baluarte, Pamplona, con cocina, Wi-Fi, aire acondicionado y lavadora."
+traduccion: "/en/baluarte/accommodation-near-baluarte-pamplona/"
+seo_title: "Apartamentos cerca de Baluarte en Pamplona"
 draft: false
 ---
 # Apartamentos cerca del Palacio de Congresos Baluarte en Pamplona

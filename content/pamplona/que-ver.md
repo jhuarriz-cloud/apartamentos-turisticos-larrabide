@@ -1,6 +1,7 @@
 ---
 title: "Qué ver en Pamplona: lugares imprescindibles y visitas recomendadas"
 description: "Descubre qué ver en Pamplona: el Casco Viejo, la Plaza del Castillo, la Catedral, las murallas, la Ciudadela, la Taconera y otros lugares imprescindibles."
+seo_title: "Qué ver en Pamplona: lugares imprescindibles"
 draft: false
 ---
 

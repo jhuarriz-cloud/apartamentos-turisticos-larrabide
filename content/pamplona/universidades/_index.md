@@ -1,7 +1,8 @@
 ---
 
 title: "Alojamiento temporal cerca de las universidades de Pamplona"
-description: "Alojamiento temporal en Pamplona para profesores visitantes, investigadores, profesionales y personas que realizan estancias académicas o formativas en la Universidad de Navarra y la UPNA."
+description: "Alojamiento temporal en Pamplona para profesores, investigadores y profesionales con estancias en la Universidad de Navarra o la UPNA."
+seo_title: "Alojamiento cerca de las universidades de Pamplona"
 draft: false
 ------------
 

@@ -1,8 +1,9 @@
 ---
-
 title: "Apartments in Pamplona"
 description: "Comfortable and fully equipped tourist apartments in Pamplona, ideal for holidays, the Camino de Santiago, cycling and business trips."
------------------------------------------------------------------------------------------------------------------------------------------------------
+seo_title: "Holiday Apartments in Pamplona, Spain"
+traduccion: "/"
+---
 
 
 Welcome to **Apartamentos Turísticos Larrabide**, a comfortable and welcoming place to stay in Pamplona.
@@ -23,37 +24,37 @@ Choose the apartment that best suits your stay.
 
 <div class="international-card">
 
-<img src="/images/apartamentos/boho-chic/portada.jpg" alt="Boho Chic apartment in Pamplona">
+<img loading="lazy" src="/images/apartamentos/boho-chic/portada.jpg" alt="Boho Chic apartment in Pamplona">
 
 <h3>Boho Chic</h3>
 
 <p>A warm and welcoming apartment with its own character, designed for a comfortable stay in Pamplona.</p>
 
-<a href="/apartamentos/">Discover the apartment →</a>
+<a href="/apartamentos/boho-chic/">Discover the apartment →</a>
 
 </div>
 
 <div class="international-card">
 
-<img src="/images/apartamentos/industrial/portada.jpg" alt="Industrial apartment in Pamplona">
+<img loading="lazy" src="/images/apartamentos/industrial/portada.jpg" alt="Industrial apartment in Pamplona">
 
 <h3>Industrial</h3>
 
 <p>A modern apartment with an urban style and comfortable spaces for your stay in Pamplona.</p>
 
-<a href="/apartamentos/">Discover the apartment →</a>
+<a href="/apartamentos/industrial/">Discover the apartment →</a>
 
 </div>
 
 <div class="international-card">
 
-<img src="/images/apartamentos/nordico/portada.jpg" alt="Nordic apartment in Pamplona">
+<img loading="lazy" src="/images/apartamentos/nordico/portada.jpg" alt="Nordic apartment in Pamplona">
 
 <h3>Nordic</h3>
 
 <p>A bright and peaceful apartment inspired by Scandinavian design.</p>
 
-<a href="/apartamentos/">Discover the apartment →</a>
+<a href="/apartamentos/nordico/">Discover the apartment →</a>
 
 </div>
 
@@ -79,7 +80,7 @@ Whether you are visiting Pamplona for a few days, travelling for work or explori
 
 <div class="international-card">
 
-<img src="/images/camino.webp" alt="Camino de Santiago in Pamplona">
+<img loading="lazy" src="/images/camino.webp" alt="Camino de Santiago in Pamplona">
 
 <h3>Walking the Camino de Santiago?</h3>
 
@@ -91,7 +92,7 @@ Whether you are visiting Pamplona for a few days, travelling for work or explori
 
 <div class="international-card">
 
-<img src="/images/bike.webp" alt="Cycling in Pamplona and Navarra">
+<img loading="lazy" src="/images/bike.webp" alt="Cycling in Pamplona and Navarra">
 
 <h3>Travelling by bicycle?</h3>
 
@@ -103,7 +104,7 @@ Whether you are visiting Pamplona for a few days, travelling for work or explori
 
 <div class="international-card">
 
-<img src="/images/baluarte.webp" alt="Baluarte Congress Centre in Pamplona">
+<img loading="lazy" src="/images/baluarte.webp" alt="Baluarte Congress Centre in Pamplona">
 
 <h3>Coming to Pamplona for a congress?</h3>
 

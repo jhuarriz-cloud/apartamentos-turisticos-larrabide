@@ -1,6 +1,6 @@
 ---
 title: "Cicloturismo en Navarra desde Pamplona"
-description: "Descubre Navarra en bicicleta desde Pamplona: rutas de carretera, gravel, BTT, vías verdes y grandes recorridos. Encuentra rutas y alojamiento para ciclistas en Apartamentos Turísticos Larrabide."
+description: "Navarra en bici desde Pamplona: rutas de carretera, gravel, BTT y vías verdes, y apartamentos con guarda bicicletas seguro."
 draft: false
 ---
 

@@ -29,9 +29,7 @@
 
             <a class="card-image" href="{{ .RelPermalink }}">
 
-                <img
-                    src="{{ .Params.hero }}"
-                    alt="{{ .Title }}">
+                {{ partial "img.html" (dict "src" .Params.hero "alt" .Title) }}
 
             </a>
 

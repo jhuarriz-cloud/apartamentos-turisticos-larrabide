@@ -709,3 +709,49 @@ nav .button-nav:hover {
 .apartments-intro li{
     margin-bottom:10px;
 }
+
+
+/* ===========================
+   PIE CON ENLACES E IMÁGENES
+=========================== */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+footer .footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 24px;
+    margin-bottom: 24px;
+}
+
+footer .footer-links a {
+    color: white;
+    padding: 6px 0;
+}
+
+.apartment-text p {
+    margin: 0 0 1rem;
+}
+
+/* La foto de la portada en inglés se salía de la pantalla en el móvil */
+img.article-image,
+.article-image-link {
+    display: block;
+    max-width: 100%;
+}
+
+img.article-image {
+    width: auto;
+    height: auto;
+    box-sizing: border-box;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.section .container > ul {
+    padding-left: 1.4rem;
+}

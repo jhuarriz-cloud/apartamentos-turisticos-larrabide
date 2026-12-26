@@ -1,4 +1,4 @@
-<section class="international">
+<section class="international" lang="en">
 
     <div class="container">
 
@@ -13,10 +13,7 @@
 
             <article class="international-card">
 
-                <img
-                    src="/images/camino.jpg"
-                    alt="Camino de Santiago in Pamplona"
-                >
+                {{ partial "img.html" (dict "src" "/images/camino.webp" "alt" "Camino de Santiago in Pamplona") }}
 
                 <h3>Camino de Santiago</h3>
 
@@ -35,10 +32,7 @@
 
             <article class="international-card">
 
-                <img
-                    src="/images/bike.jpg"
-                    alt="Bike Friendly Apartments"
-                >
+                {{ partial "img.html" (dict "src" "/images/bike.webp" "alt" "Bike Friendly Apartments") }}
 
                 <h3>Bike Friendly</h3>
 
@@ -57,10 +51,7 @@ Read Guide
 
             <article class="international-card">
 
-                <img
-                    src="/images/baluarte.jpg"
-                    alt="Congress Accommodation"
-                >
+                {{ partial "img.html" (dict "src" "/images/baluarte.webp" "alt" "Congress Accommodation") }}
 
                 <h3>Congress Visitors</h3>
 
@@ -80,7 +71,7 @@ Read Guide
     </div>
 
 </section>
-<section class="why-us">
+<section class="why-us" lang="en">
   <div class="container">
 
     <h2>Why Choose Our Apartments?</h2>

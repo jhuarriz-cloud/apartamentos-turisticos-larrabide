@@ -1,14 +1,33 @@
+{{ $en := hasPrefix .RelPermalink "/en/" }}
 <footer>
 
 <div class="container">
 
-<p>
+<nav class="footer-links" aria-label="{{ if $en }}Footer{{ else }}Pie de página{{ end }}">
+{{ if $en }}
+<a href="/en/">Apartments in Pamplona</a>
+<a href="/en/book/">Book</a>
+<a href="/en/camino/where-to-stay-in-pamplona/">Camino de Santiago</a>
+<a href="/en/bike/">Bike-friendly</a>
+<a href="/en/baluarte/accommodation-near-baluarte-pamplona/">Near Baluarte</a>
+<a href="{{ .Params.traduccion | default "/" }}" hreflang="es" lang="es">Español</a>
+{{ else }}
+<a href="/apartamentos/">Apartamentos en Pamplona</a>
+<a href="/reservar/">Reservar</a>
+<a href="/pamplona/que-ver/">Qué ver</a>
+<a href="/pamplona/como-llegar/">Cómo llegar</a>
+<a href="/pamplona/san-fermin/">San Fermín</a>
+<a href="/pamplona/baluarte/">Alojamiento cerca de Baluarte</a>
+<a href="/congresos-y-viajes-trabajo/">Viajes de trabajo</a>
+<a href="/pamplona/universidades/">Estancias universitarias</a>
+<a href="/contacto/">Contacto</a>
+<a href="{{ .Params.traduccion | default "/en/" }}" hreflang="en" lang="en">English</a>
+{{ end }}
+</nav>
 
-© {{ now.Year }}
+<p>C/ Larrabide, 3 bis · 31005 Pamplona (Navarra)</p>
 
-Apartamentos Turísticos Larrabide
-
-</p>
+<p>© {{ now.Year }} Apartamentos Turísticos Larrabide</p>
 
 </div>
 

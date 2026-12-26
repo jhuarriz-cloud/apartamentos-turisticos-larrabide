@@ -1,162 +1,54 @@
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "LodgingBusiness",
-  "@id": "{{ .Site.BaseURL }}#lodging",
-  "name": "Apartamentos Turísticos Larrabide",
-  "url": "{{ .Site.BaseURL }}",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "C/ Larrabide, 3 bis",
-    "addressLocality": "Pamplona",
-    "addressRegion": "Navarra",
-    "addressCountry": "ES"
-  },
-  "amenityFeature": [
-    {
-      "@type": "LocationFeatureSpecification",
-      "name": "Wi-Fi",
-      "value": true
-    },
-    {
-      "@type": "LocationFeatureSpecification",
-      "name": "Lavadora",
-      "value": true
-    },
-    {
-      "@type": "LocationFeatureSpecification",
-      "name": "Cocina",
-      "value": true
-    },
-    {
-      "@type": "LocationFeatureSpecification",
-      "name": "Guarda bicicletas",
-      "value": true
-    }
-  ]
-}
-</script> 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Inicio",
-      "item": "{{ .Site.BaseURL }}"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "{{ .Title }}",
-      "item": "{{ .Permalink }}"
-    }
-  ]
-}
-</script>
-{{ if eq .Section "apartamentos" }}
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Apartment",
-  "@id": "{{ .Permalink }}#apartment",
-  "name": "{{ .Title }}",
-  "description": "{{ .Description }}",
-  "url": "{{ .Permalink }}",
-  "image": "{{ .Params.hero | absURL }}",
-  "numberOfBedrooms": {{ .Params.dormitorios }},
-  "occupancy": {
-    "@type": "QuantitativeValue",
-    "maxValue": {{ .Params.capacidad }}
-  },
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "C/ Larrabide, 3 bis",
-    "addressLocality": "Pamplona",
-    "addressRegion": "Navarra",
-    "addressCountry": "ES"
-  },
-  "containedInPlace": {
-    "@type": "LodgingBusiness",
-    "@id": "{{ .Site.BaseURL }}#lodging",
-    "name": "Apartamentos Turísticos Larrabide"
-  },
-  "sameAs": [
-    "{{ .Params.booking }}",
-    "{{ .Params.airbnb }}"
-  ]
-}
-</script>
-{{ if eq .Section "bike" }}
-<script type="application/ld+json">
-{
-  "@context":"https://schema.org",
-  "@type":"FAQPage",
-  "mainEntity":[
-    {
-      "@type":"Question",
-      "name":"Is the accommodation suitable for road cyclists?",
-      "acceptedAnswer":{
-        "@type":"Answer",
-        "text":"Yes. Our apartments are ideal for road cyclists and include secure indoor bicycle storage."
-      }
-    },
-    {
-      "@type":"Question",
-      "name":"Can I safely store an expensive bicycle?",
-      "acceptedAnswer":{
-        "@type":"Answer",
-        "text":"Yes. We provide secure indoor bicycle storage for road bikes, gravel bikes, mountain bikes and e-bikes."
-      }
-    },
-    {
-      "@type":"Question",
-      "name":"Is there a washing machine?",
-      "acceptedAnswer":{
-        "@type":"Answer",
-        "text":"Yes. Every apartment includes a private washing machine."
-      }
-    },
-    {
-      "@type":"Question",
-      "name":"Do the apartments have air conditioning?",
-      "acceptedAnswer":{
-        "@type":"Answer",
-        "text":"Yes. All apartments are fully air conditioned."
-      }
-    },
-    {
-      "@type":"Question",
-      "name":"Can I prepare my own meals?",
-      "acceptedAnswer":{
-        "@type":"Answer",
-        "text":"Yes. Every apartment has a fully equipped kitchen."
-      }
-    },
-    {
-      "@type":"Question",
-      "name":"Is the accommodation close to the Camino de Santiago?",
-      "acceptedAnswer":{
-        "@type":"Answer",
-        "text":"Yes. Our apartments are conveniently located for pilgrims and cyclists travelling along the Camino."
-      }
-    }
-  ]
-}
-</script>
-{{ if eq .Section "bike" }}
-<script type="application/ld+json">
-{
-  "@context":"https://schema.org",
-  "@type":"ImageObject",
-  "contentUrl":"{{ "/images/bike/bike-friendly-pamplona.webp" | absURL }}",
-  "name":"Bike Friendly Accommodation in Pamplona",
-  "description":"Secure indoor bicycle storage at Apartamentos Turísticos Larrabide in Pamplona.",
-  "license":"{{ .Site.BaseURL }}"
-}
-</script>
-{{ end }}
-{{ end }}
-{{ end }}
+{{- $base := site.BaseURL -}}
+{{- $negocio := print $base "#lodging" -}}
+{{- $direccion := dict "@type" "PostalAddress" "streetAddress" "C/ Larrabide, 3 bis" "postalCode" "31005" "addressLocality" "Pamplona" "addressRegion" "Navarra" "addressCountry" "ES" -}}
+{{- $servicios := slice -}}
+{{- range slice "Wi-Fi" "Lavadora" "Cocina" "Aire acondicionado" "Ascensor" "Guarda bicicletas" -}}
+  {{- $servicios = $servicios | append (dict "@type" "LocationFeatureSpecification" "name" . "value" true) -}}
+{{- end -}}
+
+{{- $grafo := slice (dict
+  "@type" "LodgingBusiness"
+  "@id" $negocio
+  "name" "Apartamentos Turísticos Larrabide"
+  "url" $base
+  "image" ("/images/hero.jpg" | absURL)
+  "address" $direccion
+  "hasMap" "https://maps.app.goo.gl/2n5KXxqY9M4p1R1f9"
+  "sameAs" (slice "https://www.airbnb.es/pr/apartamentosturisticoslarrabide")
+  "amenityFeature" $servicios) -}}
+
+{{- if .IsHome -}}
+  {{- $grafo = $grafo | append (dict "@type" "WebSite" "@id" (print $base "#website") "url" $base "name" "Apartamentos Turísticos Larrabide" "publisher" (dict "@id" $negocio)) -}}
+{{- else -}}
+  {{- /* Migas de pan con la jerarquía real de la web */ -}}
+  {{- $migas := slice (dict "@type" "ListItem" "position" 1 "name" "Inicio" "item" $base) -}}
+  {{- $pos := 1 -}}
+  {{- range .Ancestors.Reverse -}}
+    {{- if and (not .IsHome) .File -}}
+      {{- $pos = add $pos 1 -}}
+      {{- $migas = $migas | append (dict "@type" "ListItem" "position" $pos "name" .Title "item" .Permalink) -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $migas = $migas | append (dict "@type" "ListItem" "position" (add $pos 1) "name" .Title "item" .Permalink) -}}
+  {{- $grafo = $grafo | append (dict "@type" "BreadcrumbList" "itemListElement" $migas) -}}
+{{- end -}}
+
+{{- if and .IsPage (eq .Section "apartamentos") -}}
+  {{- $fotos := slice (.Params.hero | absURL) -}}
+  {{- range first 8 .Params.gallery -}}{{- $fotos = $fotos | append (. | absURL) -}}{{- end -}}
+  {{- $grafo = $grafo | append (dict
+    "@type" "Apartment"
+    "@id" (print .Permalink "#apartment")
+    "name" .Title
+    "description" .Description
+    "url" .Permalink
+    "image" $fotos
+    "identifier" .Params.registro
+    "numberOfBedrooms" .Params.dormitorios
+    "numberOfBathroomsTotal" .Params.banos
+    "occupancy" (dict "@type" "QuantitativeValue" "maxValue" .Params.capacidad)
+    "address" $direccion
+    "containedInPlace" (dict "@id" $negocio)
+    "sameAs" (slice .Params.booking)) -}}
+{{- end -}}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" $grafo | jsonify | safeJS }}</script>

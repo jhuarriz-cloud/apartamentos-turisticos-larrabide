@@ -1,6 +1,7 @@
 ---
 title: "Apartamentos Turísticos en Pamplona"
-description: "Apartamentos turísticos en Pamplona con cocina, Wi-Fi, aire acondicionado y excelente ubicación cerca del centro, Baluarte, la Universidad de Navarra y el Camino de Santiago."
+description: "Apartamentos turísticos en Pamplona con cocina, Wi-Fi y aire acondicionado, bien comunicados con el centro, Baluarte y las universidades."
+traduccion: "/en/"
 draft: false
 ---
 

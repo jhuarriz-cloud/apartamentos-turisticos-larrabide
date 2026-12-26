@@ -1,6 +1,6 @@
 ---
 title: "Pamplona: qué ver, qué hacer y dónde alojarse"
-description: "Descubre Pamplona: qué ver y hacer, eventos, conciertos, congresos, gastronomía, San Fermín y los mejores planes para disfrutar de la ciudad. Alójate en Apartamentos Turísticos Larrabide."
+description: "Guía de Pamplona: qué ver y hacer, eventos, conciertos, gastronomía y San Fermín, y dónde alojarte durante tu visita."
 draft: false
 ---
 

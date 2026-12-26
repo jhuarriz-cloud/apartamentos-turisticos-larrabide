@@ -1,6 +1,7 @@
 ---
 title: "Book an Apartment in Pamplona"
 description: "Book a fully equipped tourist apartment in Pamplona. Ideal for pilgrims, cyclists, business trips, congresses and stays of several days."
+traduccion: "/reservar/"
 draft: false
 ---
 
@@ -42,7 +43,7 @@ If you are attending a congress, see our guide to [accommodation near Baluarte C
 
 Check availability and choose the apartment that best fits your trip.
 
-**[Check availability and book your stay](https://apartamentosturisticoslarrabide.es/reservar/)**
+**[Check availability and book your stay](/reservar/)**
 
 We look forward to welcoming you to Pamplona.
 

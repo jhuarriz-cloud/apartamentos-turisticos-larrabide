@@ -5,13 +5,12 @@
     content="width=device-width, initial-scale=1"
 >
 
-<title>
-{{ if .IsHome }}
-    Apartamentos Turísticos en Pamplona | Apartamentos Larrabide
-{{ else }}
-    {{ .Title }} | Apartamentos Turísticos Larrabide
-{{ end }}
-</title>
+{{- $brand := " | Apartamentos Larrabide" -}}
+{{- $titulo := .Params.seo_title | default .Title -}}
+{{- if le (strings.RuneCount $titulo) 40 }}{{ $titulo = print $titulo $brand }}{{ end -}}
+{{- if .IsHome }}{{ $titulo = "Apartamentos Turísticos en Pamplona | Apartamentos Larrabide" }}{{ end -}}
+{{- $imagen := .Params.hero | default "/images/hero.jpg" -}}
+<title>{{ $titulo }}</title>
 
 
 {{ with .Description }}
@@ -32,7 +31,7 @@
 
 <meta
     name="robots"
-    content="index,follow"
+    content="index,follow,max-image-preview:large"
 >
 
 <meta
@@ -50,13 +49,24 @@
     href="{{ .Permalink }}"
 >
 
+{{ with .Params.traduccion }}
+{{ $en := hasPrefix $.RelPermalink "/en/" }}
+<link rel="alternate" hreflang="{{ if $en }}en{{ else }}es{{ end }}" href="{{ $.Permalink }}">
+<link rel="alternate" hreflang="{{ if $en }}es{{ else }}en{{ end }}" href="{{ . | absURL }}">
+<link rel="alternate" hreflang="x-default" href="{{ if $en }}{{ . | absURL }}{{ else }}{{ $.Permalink }}{{ end }}">
+{{ end }}
+
+{{ if .IsHome }}
+<link rel="preload" as="image" href="/images/hero.jpg" fetchpriority="high">
+{{ end }}
+
 <!-- =====================================================
      OPEN GRAPH
 ===================================================== -->
 
 <meta
     property="og:title"
-    content="{{ .Title }} | Apartamentos Turísticos Larrabide"
+    content="{{ $titulo }}"
 >
 
 <meta
@@ -86,18 +96,14 @@
 
 <meta
     property="og:image"
-    content="{{ with .Params.hero }}{{ . | absURL }}{{ else }}{{ "/images/hero.jpg" | absURL }}{{ end }}"
+    content="{{ $imagen | absURL }}"
 >
 
-<meta
-    property="og:image:width"
-    content="1200"
->
-
-<meta
-    property="og:image:height"
-    content="630"
->
+{{ $archivo := print "static" $imagen }}
+{{ if fileExists $archivo }}{{ with imageConfig $archivo }}
+<meta property="og:image:width" content="{{ .Width }}">
+<meta property="og:image:height" content="{{ .Height }}">
+{{ end }}{{ end }}
 
 <meta
     property="og:image:alt"
@@ -118,7 +124,7 @@
 
 <meta
     name="twitter:title"
-    content="{{ .Title }} | Apartamentos Turísticos Larrabide"
+    content="{{ $titulo }}"
 >
 
 <meta
@@ -128,7 +134,7 @@
 
 <meta
     name="twitter:image"
-    content="{{ with .Params.hero }}{{ . | absURL }}{{ else }}{{ "/images/hero.jpg" | absURL }}{{ end }}"
+    content="{{ $imagen | absURL }}"
 >
 
 <meta

@@ -1,10 +1,9 @@
 ---
 title: "Alojamiento para congresos y viajes de trabajo en Pamplona"
 description: "Apartamentos turísticos en Pamplona para congresos, eventos, viajes de trabajo y estancias profesionales. Cerca de Baluarte y Navarra Arena."
+seo_title: "Alojamiento para congresos y trabajo en Pamplona"
 draft: false
 ---
-
-# Alojamiento para congresos y viajes de trabajo en Pamplona
 
 ## Apartamentos Turísticos Larrabide
 

@@ -26,9 +26,7 @@
 
                 <div class="reservation-image">
 
-                    <img
-                        src="{{ .Params.hero }}"
-                        alt="{{ .Title }}">
+                    {{ partial "img.html" (dict "src" .Params.hero "alt" .Title) }}
 
                 </div>
 

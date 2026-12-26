@@ -1,6 +1,7 @@
 ---
-title: "Apartamentos"
-description: "Descubre nuestros tres apartamentos turísticos en Pamplona."
+title: "Apartamentos turísticos en Pamplona"
+description: "Tres apartamentos turísticos en Pamplona para 5 o 6 personas, con 2 dormitorios, terraza, cocina, aire acondicionado y guarda bicicletas."
+seo_title: "Apartamentos turísticos con terraza en Pamplona"
 ---
 
 ## ¿Por qué elegir nuestros apartamentos?

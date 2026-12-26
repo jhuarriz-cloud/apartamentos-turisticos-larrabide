@@ -1,5 +1,6 @@
 ---
-title: "Dónde reservar"
-description: "Reserva tu estancia en Apartamentos Turísticos Larrabide a través de Booking.com o Airbnb."
+title: "Reservar apartamento en Pamplona"
+description: "Consulta disponibilidad y reserva tu apartamento turístico en Pamplona en Booking.com o Airbnb. Tres apartamentos para 5 o 6 personas."
+traduccion: "/en/book/"
 draft: false
 ---

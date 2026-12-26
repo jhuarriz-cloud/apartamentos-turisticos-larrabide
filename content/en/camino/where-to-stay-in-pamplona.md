@@ -1,6 +1,6 @@
 ---
 title: "Where to Stay in Pamplona on the Camino de Santiago"
-description: "Looking for the best place to stay in Pamplona on the Camino de Santiago? Discover comfortable apartments with secure bicycle storage, air conditioning, washing facilities and an ideal location close to the historic centre."
+description: "Where to stay in Pamplona on the Camino de Santiago: apartments with washing machine, air conditioning and secure bike storage, 15 minutes from the Old Town."
 ---
 
 
@@ -116,7 +116,7 @@ Walking distances include:
 
 📍 **Google Maps**
 
-https://maps.google.com/?q=Calle+Larrabide+3+bis,+31005+Pamplona
+[See the location on Google Maps](https://maps.app.goo.gl/2n5KXxqY9M4p1R1f9)
 
 Nearby you will also find pharmacies, cafés, bakeries, green areas and everything needed for a comfortable stay.
 ---

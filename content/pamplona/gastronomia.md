@@ -1,6 +1,7 @@
 ---
 title: "Gastronomía de Pamplona: qué comer y qué probar en Navarra"
 description: "Descubre la gastronomía de Pamplona y Navarra: pintxos, verduras de la huerta navarra, productos locales y platos tradicionales que probar durante tu visita."
+seo_title: "Gastronomía de Pamplona: qué comer y probar"
 draft: false
 ---
 

@@ -10,10 +10,7 @@
             {{ .Description }}
         </p>
 
-        <img
-            class="hero-image"
-            src="{{ .Params.hero }}"
-            alt="{{ .Title }}">
+        {{ partial "img.html" (dict "src" .Params.hero "alt" .Title "class" "hero-image" "eager" true) }}
 
     </div>
 
@@ -98,6 +95,25 @@
 </section>
 
 
+<section class="container apartment-info apartment-text">
+
+    {{ .Content }}
+
+    <p>Registro turístico de Navarra: {{ .Params.registro }}</p>
+
+    <p>
+        {{ with .Params.booking }}<a class="button" href="{{ . }}" target="_blank" rel="noopener noreferrer">Reservar en Booking</a>{{ end }}
+        {{ with .Params.airbnb }}<a class="button" href="{{ . }}" target="_blank" rel="noopener noreferrer">Ver en Airbnb</a>{{ end }}
+    </p>
+
+    <p>
+        También puede interesarte: <a href="/pamplona/que-ver/">qué ver en Pamplona</a>,
+        <a href="/pamplona/como-llegar/">cómo llegar</a> y
+        <a href="/pamplona/baluarte/">alojamiento cerca de Baluarte</a>.
+    </p>
+
+</section>
+
 <section class="container apartment-gallery">
 
     <h2>Galería</h2>
@@ -106,7 +122,7 @@
 
         {{ range .Params.gallery }}
 
-        <img src="{{ . }}" alt="{{ $.Title }}">
+        {{ partial "img.html" (dict "src" . "alt" (partial "alt-foto.html" (dict "foto" . "tipo" $.Params.tipo))) }}
 
         {{ end }}
 
