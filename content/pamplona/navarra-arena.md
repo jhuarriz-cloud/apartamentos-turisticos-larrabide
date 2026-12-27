@@ -10,6 +10,8 @@ draft: false
 
 **Próxima gran cita:** los [Premios Goya, el 6 de febrero de 2027](/pamplona/premios-goya-2027/).
 
+**En verano:** los [CrossFit Games, del 29 de julio al 1 de agosto de 2027](/pamplona/crossfit-games-2027/).
+
 ## Por qué alojarte aquí si vienes a un evento
 
 - **Cabe todo el grupo:** cada apartamento es para 5 o 6 personas.
