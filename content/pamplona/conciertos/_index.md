@@ -1,7 +1,7 @@
 ---
 title: "Conciertos y eventos musicales en Pamplona | Agenda 2026-2027"
 description: "Agenda actualizada de conciertos, música clásica, ópera, flamenco, musicales y espectáculos musicales en Baluarte, Pamplona."
-lastmod: "2026-12-27T13:02:34.281644"
+lastmod: "2026-12-28T16:09:22.344430"
 ---
 
 <div class="page-section">
@@ -21,50 +21,11 @@ musicales, coros y otros espectáculos musicales.
 </p>
 
 <p class="actualizacion">
-Última actualización: 27/12/2026 13:02
+Última actualización: 28/12/2026 16:09
 </p>
 
 
 <div class="eventos-lista">
-
-<article class="evento-card">
-
-<div class="evento-card-content">
-
-<h2>Pica Pica - Navidad Total</h2>
-
-<div class="evento-datos">
-
-<span class="evento-fecha">
-28 de diciembre de 2026
-</span>
-
-<span class="evento-separador">·</span>
-
-<span class="evento-hora">
-17:00
-</span>
-
-<span class="evento-separador">·</span>
-
-<span class="evento-sala">
-Sala Principal
-</span>
-
-</div>
-
-<a
-class="evento-boton"
-href="https://baluarte.com/es/agenda/evento/pica-pica-navidad-total-28-diciembre-2026"
-target="_blank"
-rel="noopener noreferrer"
->
-Ver información y entradas
-</a>
-
-</div>
-
-</article>
 
 <article class="evento-card">
 
@@ -2240,6 +2201,45 @@ Sala de Cámara
 <a
 class="evento-boton"
 href="https://baluarte.com/es/agenda/evento/concierto-arco-10-motivos-para-seguir-cantando-16-octubre-2027"
+target="_blank"
+rel="noopener noreferrer"
+>
+Ver información y entradas
+</a>
+
+</div>
+
+</article>
+
+<article class="evento-card">
+
+<div class="evento-card-content">
+
+<h2>Merche</h2>
+
+<div class="evento-datos">
+
+<span class="evento-fecha">
+05 de noviembre de 2027
+</span>
+
+<span class="evento-separador">·</span>
+
+<span class="evento-hora">
+20:30
+</span>
+
+<span class="evento-separador">·</span>
+
+<span class="evento-sala">
+Sala Principal
+</span>
+
+</div>
+
+<a
+class="evento-boton"
+href="https://baluarte.com/es/agenda/evento/merche-que-me-quiten-lo-bailao-25anios-5-noviembre-2027"
 target="_blank"
 rel="noopener noreferrer"
 >
