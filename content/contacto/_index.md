@@ -10,6 +10,10 @@ C/ Larrabide, 3 bis
 
 [Ver la ubicación en Google Maps](https://maps.app.goo.gl/2n5KXxqY9M4p1R1f9)
 
+## ¿Tienes alguna duda?
+
+Escríbenos a **[apartamentoslarrabide@gmail.com](mailto:apartamentoslarrabide@gmail.com)**. Atendemos únicamente por correo electrónico.
+
 ## Consultas y reservas
 
 Puedes consultar la disponibilidad y reservar en Booking.com o Airbnb desde nuestra [página de reservas](/reservar/).

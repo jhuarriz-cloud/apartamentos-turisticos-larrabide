@@ -45,6 +45,10 @@ Check availability and choose the apartment that best fits your trip.
 
 **[Check availability and book your stay](/reservar/)**
 
+## Any questions?
+
+Email us at **[apartamentoslarrabide@gmail.com](mailto:apartamentoslarrabide@gmail.com)**. We only handle enquiries by email.
+
 We look forward to welcoming you to Pamplona.
 
 **Buen Camino!**
