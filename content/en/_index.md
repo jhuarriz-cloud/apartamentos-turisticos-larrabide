@@ -16,7 +16,10 @@ Located at **Calle Larrabide 3 bis**, our apartments are a convenient base for e
 <img src="/images/hero.jpg" alt="Apartamentos Turísticos Larrabide in Pamplona" class="article-image">
 </a>
 
-**Coming for the 2027 CrossFit Games?** [See where to stay near Navarra Arena, July 29 to August 1](/en/crossfit-games-2027/).
+**Coming for an event at Navarra Arena in 2027?** See where to stay for:
+
+- [Rhythmic Gymnastics European Championships, May 12 to 16](/en/rhythmic-gymnastics-europeans-2027/)
+- [CrossFit Games, July 29 to August 1](/en/crossfit-games-2027/)
 
 ## Our apartments
 

@@ -8,9 +8,11 @@ draft: false
 
 ¿Vienes a un concierto, un partido o un congreso en **Navarra Arena**? Desde Apartamentos Turísticos Larrabide puedes ir y volver **andando, en unos 20 minutos**, sin buscar aparcamiento ni taxi a la salida.
 
-**Próxima gran cita:** los [Premios Goya, el 6 de febrero de 2027](/pamplona/premios-goya-2027/).
+## Próximos eventos
 
-**En verano:** los [CrossFit Games, del 29 de julio al 1 de agosto de 2027](/pamplona/crossfit-games-2027/).
+- **6 de febrero de 2027:** [Premios Goya](/pamplona/premios-goya-2027/)
+- **Del 12 al 16 de mayo de 2027:** [Europeo de Gimnasia Rítmica](/pamplona/europeo-gimnasia-ritmica-2027/)
+- **Del 29 de julio al 1 de agosto de 2027:** [CrossFit Games](/pamplona/crossfit-games-2027/)
 
 ## Por qué alojarte aquí si vienes a un evento
 
