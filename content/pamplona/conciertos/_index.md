@@ -1,7 +1,7 @@
 ---
 title: "Conciertos y eventos musicales en Pamplona | Agenda 2026-2027"
 description: "Agenda actualizada de conciertos, música clásica, ópera, flamenco, musicales y espectáculos musicales en Baluarte, Pamplona."
-lastmod: "2026-12-28T16:09:22.344430"
+lastmod: "2026-12-29T14:55:31.812555"
 ---
 
 <div class="page-section">
@@ -21,7 +21,7 @@ musicales, coros y otros espectáculos musicales.
 </p>
 
 <p class="actualizacion">
-Última actualización: 28/12/2026 16:09
+Última actualización: 29/12/2026 14:55
 </p>
 
 
@@ -432,7 +432,7 @@ Ver información y entradas
 <span class="evento-separador">·</span>
 
 <span class="evento-hora">
-21:15
+20:15
 </span>
 
 <span class="evento-separador">·</span>
@@ -471,7 +471,7 @@ Ver información y entradas
 <span class="evento-separador">·</span>
 
 <span class="evento-hora">
-21:15
+20:15
 </span>
 
 <span class="evento-separador">·</span>
