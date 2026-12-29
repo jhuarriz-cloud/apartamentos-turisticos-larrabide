@@ -5,7 +5,7 @@
 
         {{ .Content }}
 
-        {{ partial "guia-pamplona.html" . }}
+        {{ if not (.HasShortcode "guia-pamplona") }}{{ partial "guia-pamplona.html" . }}{{ end }}
 
     </div>
 </div>

@@ -2,11 +2,13 @@
 
             <h2>Descubre Pamplona</h2>
 
+            {{ if not (.HasShortcode "guia-pamplona") }}
             <p class="intro">
                 Todo lo que necesitas para planificar tu visita a Pamplona:
                 lugares de interés, gastronomía, fiestas, transporte y los
                 principales eventos de la ciudad.
             </p>
+            {{ end }}
 
             <div class="pamplona-guia-grid">
 
