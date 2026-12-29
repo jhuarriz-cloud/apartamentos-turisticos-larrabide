@@ -212,7 +212,7 @@ Es el más antiguo de la ciudad. Está junto al Ayuntamiento, al lado del inicio
 </p>
 
 <p>
-<strong>Horario:</strong> de lunes a sábado, de 8:00 a 14:30. Los viernes y las vísperas de festivo abre también de 17:00 a 20:00.
+<strong>Horario:</strong> de lunes a sábado, de 8:00 a 14:00. Los viernes abre también de 17:00 a 20:00.
 </p>
 
 <p class="tienda-botones"><a href="tel:+34948221858" aria-label="Llamar al Mercado de Santo Domingo">📞 948 22 18 58</a><a href="https://www.pamplona.es/entidades/mercado-de-santo-domingo" target="_blank" rel="noopener" aria-label="Información del Mercado de Santo Domingo">🌐 Información</a></p>

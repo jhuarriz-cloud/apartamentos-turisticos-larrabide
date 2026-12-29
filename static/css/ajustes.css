@@ -303,3 +303,7 @@ header .menu a {
     flex-wrap: wrap;
     gap: 14px;
 }
+
+.page-section section h3 {
+    margin-top: 1.6rem;
+}
