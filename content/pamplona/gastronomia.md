@@ -141,6 +141,30 @@ Una buena opción es combinar una visita turística con una ruta gastronómica p
 
 <section>
 
+<h2>Un asador al lado de los apartamentos: Olaverri</h2>
+
+<div class="guia-destacado">
+
+<p>
+<strong>C/ Santa Marta, 4 · 31005 Pamplona</strong>
+</p>
+
+<p>
+Si te apetece cenar bien sin alejarte del alojamiento, el <strong>Asador Olaverri</strong> está al lado de los Apartamentos Turísticos Larrabide. Su especialidad es la brasa, tanto en carnes como en pescado fresco.
+</p>
+
+<p>
+Es mejor reservar mesa. En verano cierra unas semanas por vacaciones, así que consulta las fechas en su web.
+</p>
+
+<p class="tienda-botones"><a href="tel:+34948235063" aria-label="Llamar al Asador Olaverri">📞 948 23 50 63</a><a href="https://www.asadorolaverri.com/" target="_blank" rel="noopener" aria-label="Web del Asador Olaverri">🌐 Web</a><a href="https://www.asadorolaverri.com/reservar/" target="_blank" rel="noopener" aria-label="Reservar mesa en el Asador Olaverri">🍽️ Reservar mesa</a></p>
+
+</div>
+
+</section>
+
+<section>
+
 <h2>Mercados y productos locales</h2>
 
 <p>
