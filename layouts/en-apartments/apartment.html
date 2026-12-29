@@ -4,6 +4,7 @@
     <div class="container">
         <h1>{{ .Title }}</h1>
         <p class="apartment-subtitle">{{ .Description }}</p>
+        {{ partial "reserva-ficha.html" (dict "a" $a "en" true) }}
         {{ partial "img.html" (dict "src" $a.Params.hero "alt" .Title "class" "hero-image" "eager" true) }}
     </div>
 </section>

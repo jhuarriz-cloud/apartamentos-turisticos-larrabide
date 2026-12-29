@@ -10,6 +10,8 @@
             {{ .Description }}
         </p>
 
+        {{ partial "reserva-ficha.html" (dict "a" . "en" false) }}
+
         {{ partial "img.html" (dict "src" .Params.hero "alt" .Title "class" "hero-image" "eager" true) }}
 
     </div>

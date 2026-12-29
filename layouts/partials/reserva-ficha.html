@@ -1,0 +1,5 @@
+{{- /* a: ficha con los enlaces; en: textos en inglés */ -}}
+<div class="reserva-ficha">
+    {{ with .a.Params.booking }}<a class="button" href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ if $.en }}Book on Booking{{ else }}Reservar en Booking{{ end }}</a>{{ end }}
+    {{ with .a.Params.airbnb }}<a class="button button-airbnb" href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ if $.en }}See on Airbnb{{ else }}Ver en Airbnb{{ end }}</a>{{ end }}
+</div>

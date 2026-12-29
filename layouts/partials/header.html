@@ -1,35 +1,26 @@
+{{ $en := hasPrefix .RelPermalink "/en/" }}
 <div class="container">
 
-    <a class="logo" href="{{ if hasPrefix .RelPermalink "/en/" }}/en/{{ else }}/{{ end }}">
+    <a class="logo" href="{{ if $en }}/en/{{ else }}/{{ end }}">
         Apartamentos Turísticos Larrabide
     </a>
 
-    <nav>
+    <nav class="menu" aria-label="{{ if $en }}Main menu{{ else }}Menú principal{{ end }}">
 
-        {{ if hasPrefix .RelPermalink "/en/" }}
-
-            <a href="/en/book/">Book</a>
-
-            <a href="/en/bike/">Bike-Friendly</a>
-
-            <a href="/en/baluarte/accommodation-near-baluarte-pamplona/">
-                Baluarte
-            </a>
-
+        {{ if $en }}
+            <a href="/en/">Apartments</a>
+            <a href="/en/camino/where-to-stay-in-pamplona/">Camino</a>
+            <a href="/en/bike/">Cycling</a>
+            <a href="/en/baluarte/accommodation-near-baluarte-pamplona/">Baluarte</a>
+            <a href="{{ .Params.traduccion | default "/" }}" hreflang="es" lang="es">Español</a>
+            <a class="button-nav" href="/en/book/">Book</a>
         {{ else }}
-
             <a href="/apartamentos/">Apartamentos</a>
-
             <a href="/pamplona/">Pamplona</a>
-
-            <a href="/pamplona/eventos/">Eventos</a>
-
-            <a href="/pamplona/conciertos/">Conciertos</a>
-
-            <a href="/pamplona/congresos/">Congresos</a>
-
             <a href="/cicloturismo-navarra/">Cicloturismo</a>
-
+            <a href="/contacto/">Contacto</a>
+            <a href="{{ .Params.traduccion | default "/en/" }}" hreflang="en" lang="en">English</a>
+            <a class="button-nav" href="/reservar/">Reservar</a>
         {{ end }}
 
     </nav>
