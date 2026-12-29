@@ -459,3 +459,30 @@
         overflow-x: auto;
     }
 }
+
+/* Tiendas de la guía ciclista: llamar o abrir la web con un toque */
+.tienda {
+    padding: 14px 0;
+    border-bottom: 1px solid #e4ded6;
+}
+
+.tienda p {
+    margin: 0 0 .35rem;
+}
+
+.tienda-botones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: .7rem;
+}
+
+.tienda-botones a {
+    display: inline-block;
+    padding: 9px 14px;
+    border: 1px solid #b5884c;
+    border-radius: 999px;
+    background: #fff;
+    color: #2b2b2b;
+    text-decoration: none;
+}

@@ -1,0 +1,5 @@
+<div class="tienda">
+<p class="tienda-nombre"><strong>{{ .Get "nombre" }}</strong></p>
+<p>{{ .Get "dir" }}{{ with .Get "nota" }}<br>{{ . }}{{ end }}</p>
+<p class="tienda-botones">{{ with .Get "tel" }}<a href="tel:+34{{ replace . " " "" }}" aria-label="Llamar a {{ $.Get "nombre" }}">📞 {{ . }}</a>{{ end }}{{ with .Get "web" }}<a href="{{ . }}" target="_blank" rel="noopener" aria-label="Web de {{ $.Get "nombre" }}">🌐 Web</a>{{ end }}</p>
+</div>

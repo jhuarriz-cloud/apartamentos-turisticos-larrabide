@@ -23,36 +23,49 @@ Lo que conviene saber si vienes a Pamplona con la bici: dónde comprar material,
 
 Tienda especializada en cicloturismo, con **taller propio** y **alquiler de bicicletas**, también para hacer el Camino de Santiago o la Vía Verde del Plazaola. Es nuestra recomendación si viajas con alforjas o necesitas una puesta a punto en ruta.
 
-[Web de Mundoraintxe](https://www.mundoraintxe.com/)
+<p class="tienda-botones"><a href="tel:+34948213033" aria-label="Llamar a Mundoraintxe">📞 948 21 30 33</a><a href="https://www.mundoraintxe.com/" target="_blank" rel="noopener" aria-label="Web de Mundoraintxe">🌐 Web</a></p>
 
 </div>
 
 ### Talleres y tiendas en Pamplona
 
-| Tienda | Dirección | Para qué |
-|---|---|---|
-| [Pedalier](https://pedalier.es/) | Plaza Blanca de Navarra, 4 | Tienda y taller. La más cercana a la calle Larrabide |
-| Iruña Bikes | C/ Miguel Astráin, 25-27 | Tienda y taller, al sur de la ciudad |
-| Ciclos Martín | C/ Esquíroz y C/ Ermitagaña, 7 | Tienda y taller, dos locales |
-| RotxaBikes | Parque de los Enamorados, 3 | Tienda y taller en la Rochapea, junto al río |
-| Ciclolab | Travesía Bernardino Tirapu, 1 | Alquiler, taller y bicis de segunda mano |
+Pulsa el teléfono para llamar o **Web** para ver la tienda.
+
+{{< tienda nombre="Pedalier" dir="Plaza Blanca de Navarra, 4" tel="948 24 46 62" web="https://pedalier.es/" nota="Tienda y taller. La más cercana a la calle Larrabide" >}}
+
+{{< tienda nombre="Iruña Bikes" dir="C/ Miguel Astráin, 25-27" tel="621 28 53 58" web="https://www.irunabikes.com/" nota="Tienda y taller, al sur de la ciudad" >}}
+
+{{< tienda nombre="Ciclos Martín, Esquíroz" dir="C/ Esquíroz, 20 bis" tel="948 27 62 09" web="https://www.ciclosmartin.com/" nota="Tienda y taller" >}}
+
+{{< tienda nombre="Ciclos Martín, Ermitagaña" dir="C/ Ermitagaña, 5" tel="948 17 38 34" web="https://www.ciclosmartin.com/" nota="Tienda y taller. Abre el sábado por la mañana" >}}
+
+{{< tienda nombre="RotxaBikes" dir="Parque de los Enamorados, 3" tel="629 29 01 41" web="https://rotxabikes.com/" nota="Tienda y taller en la Rochapea, junto al río" >}}
+
+{{< tienda nombre="Ciclolab" dir="Travesía Bernardino Tirapu, 1" tel="611 03 38 02" web="https://ciclolabpamplona.com/" nota="Alquiler, taller y bicis de segunda mano. También puedes reparar tú con sus herramientas" >}}
 
 ### En los alrededores
 
-| Tienda | Dirección | Localidad |
-|---|---|---|
-| Ciclos Muruzábal | Plaza los Olmos, 2, trasera | Barañáin |
-| Cycla Bikes | Ctra. Ansoáin, 25 | Ansoáin |
-| Jubike | C/ Badostáin, 7 | Sarriguren |
-| Vendebicis | C/ Mayor, 58 | Burlada |
+{{< tienda nombre="Ciclos Muruzábal" dir="Plaza los Olmos, 2, trasera, Barañáin" tel="948 26 79 21" nota="Tienda y taller" >}}
+
+{{< tienda nombre="Cycla Bikes" dir="Ctra. Ansoáin, 25, Ansoáin" tel="948 73 26 93" web="https://cyclabikes.es/" nota="Tienda y taller" >}}
+
+{{< tienda nombre="Jubike" dir="C/ Badostáin, 7, Sarriguren" tel="848 47 74 12" nota="Tienda y taller multimarca" >}}
+
+{{< tienda nombre="Vendebicis" dir="C/ Mayor, 58, Burlada" tel="948 23 89 71" web="https://vendebicis.com/" nota="Especialistas en bicis eléctricas. Llama antes si es para reparar" >}}
 
 ### Grandes tiendas de deporte
 
-Útiles para cámaras, luces, ropa, guantes o comida para la ruta:
+Útiles para cámaras, luces, ropa, guantes o comida para la ruta.
 
-- **Decathlon City**, C/ Emilio Arrieta, 2. En pleno centro, más pequeña, con taller.
-- **Decathlon Pamplona**, Avda. de Guipúzcoa, en Berriozar. La grande, con taller y más surtido.
-- **Forum Sport**, en los centros comerciales [Itaroa](https://www.forumsport.com/es-es/tiendas/forum-sport-itaroa-huarte) (Huarte), Galaria (Cordovilla) e Iruña (carretera de San Sebastián).
+{{< tienda nombre="Decathlon City" dir="C/ Emilio Arrieta, 2" tel="948 20 13 83" web="https://www.decathlon.es/es/store-view/tienda-de-deportes-city-pamplona-0070275902759" nota="En pleno centro, más pequeña, con taller" >}}
+
+{{< tienda nombre="Decathlon Pamplona" dir="Avda. de Guipúzcoa, Berriozar" tel="948 30 95 95" web="https://www.decathlon.es/es/store-view/tienda-de-deportes-pamplona-0070016900169" nota="La grande, con taller y más surtido" >}}
+
+{{< tienda nombre="Forum Sport Itaroa" dir="Centro comercial Itaroa, Huarte" tel="948 33 78 08" web="https://www.forumsport.com/es-es/tiendas/forum-sport-itaroa-huarte" >}}
+
+{{< tienda nombre="Forum Sport Galaria" dir="Parque comercial Galaria, Cordovilla" tel="948 29 25 70" web="https://www.forumsport.com/" >}}
+
+{{< tienda nombre="Forum Sport Iruña" dir="Centro comercial Iruña, carretera de San Sebastián" tel="948 30 04 96" web="https://www.forumsport.com/" >}}
 
 ### Si se rompe algo en fin de semana
 
@@ -73,7 +86,7 @@ En el centro, el aparcamiento municipal de la **C/ Mayor, 14** tiene plazas para
 
 **Lavadero Mutilva**, en la Calle A, 21, del polígono de Mutilva Baja, abre las 24 horas. Los **boxes 3 y 4 tienen soporte para bicicletas**. Es agua a presión: no apuntes de cerca a los rodamientos, el pedalier ni la dirección.
 
-[Web de Lavadero Mutilva](https://lavaderomutilva.com/servicios-del-lavadero/)
+<p class="tienda-botones"><a href="tel:+34630885877" aria-label="Llamar a Lavadero Mutilva">📞 630 88 58 77</a><a href="https://lavaderomutilva.com/servicios-del-lavadero/" target="_blank" rel="noopener" aria-label="Web de Lavadero Mutilva">🌐 Web</a></p>
 
 ## Normas que debes conocer
 
