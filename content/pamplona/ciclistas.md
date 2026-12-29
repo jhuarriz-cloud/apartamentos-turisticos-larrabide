@@ -1,16 +1,17 @@
 ---
 title: "Pamplona para ciclistas: guía práctica"
-description: "Talleres, dónde lavar la bici, estaciones de reparación gratuitas, normas y rutas con GPX para pedalear por Pamplona y sus alrededores."
+seo_title: "Pamplona para ciclistas: tiendas, talleres y rutas"
+description: "Tiendas y talleres de bicicletas en Pamplona, dónde lavar la bici, estaciones de reparación gratuitas, normas y rutas con GPX."
 draft: false
 ---
 
 # Pamplona para ciclistas: guía práctica
 
-Lo que conviene saber si vienes a Pamplona con la bici: dónde repararla y lavarla, por dónde salir de la ciudad y qué rutas hacer, con sus GPX.
+Lo que conviene saber si vienes a Pamplona con la bici: dónde comprar material, repararla y lavarla, por dónde salir de la ciudad y qué rutas hacer, con sus GPX.
 
 *Datos revisados en diciembre de 2026. Confirma los horarios antes de ir.*
 
-**En esta guía:** [Talleres](#talleres-y-tiendas) · [Reparar gratis](#estaciones-de-reparación-gratuitas) · [Lavar la bici](#dónde-lavar-la-bici) · [Normas](#normas-que-debes-conocer) · [Salir de la ciudad](#cómo-salir-de-pamplona) · [Rutas y GPX](#rutas-con-gpx) · [Agua](#agua)
+**En esta guía:** [Talleres y tiendas](#talleres-y-tiendas) · [Fin de semana](#si-se-rompe-algo-en-fin-de-semana) · [Reparar gratis](#estaciones-de-reparación-gratuitas) · [Lavar la bici](#dónde-lavar-la-bici) · [Normas](#normas-que-debes-conocer) · [Salir de la ciudad](#cómo-salir-de-pamplona) · [Rutas y GPX](#rutas-con-gpx) · [Agua](#agua)
 
 ## Talleres y tiendas
 
@@ -26,16 +27,38 @@ Tienda especializada en cicloturismo, con **taller propio** y **alquiler de bici
 
 </div>
 
-### Otros talleres
+### Talleres y tiendas en Pamplona
 
-| Taller | Dirección | Zona |
+| Tienda | Dirección | Para qué |
 |---|---|---|
-| Pedalier | Plaza Blanca de Navarra, 4 | Cerca de la calle Larrabide |
-| Iruña Bikes | C/ Miguel Astráin, 25-27 | Sur de la ciudad |
-| Ciclos Martín | C/ Ermitagaña, 7, y C/ Esquíroz | Oeste de la ciudad |
-| RotxaBikes | Parque de los Enamorados, 3 | Rochapea, junto al río |
+| [Pedalier](https://pedalier.es/) | Plaza Blanca de Navarra, 4 | Tienda y taller. La más cercana a la calle Larrabide |
+| Iruña Bikes | C/ Miguel Astráin, 25-27 | Tienda y taller, al sur de la ciudad |
+| Ciclos Martín | C/ Esquíroz y C/ Ermitagaña, 7 | Tienda y taller, dos locales |
+| RotxaBikes | Parque de los Enamorados, 3 | Tienda y taller en la Rochapea, junto al río |
+| Ciclolab | Travesía Bernardino Tirapu, 1 | Alquiler, taller y bicis de segunda mano |
 
-Muchos cierran el sábado por la tarde y el domingo. Si llegas en fin de semana, llama antes.
+### En los alrededores
+
+| Tienda | Dirección | Localidad |
+|---|---|---|
+| Ciclos Muruzábal | Plaza los Olmos, 2, trasera | Barañáin |
+| Cycla Bikes | Ctra. Ansoáin, 25 | Ansoáin |
+| Jubike | C/ Badostáin, 7 | Sarriguren |
+| Vendebicis | C/ Mayor, 58 | Burlada |
+
+### Grandes tiendas de deporte
+
+Útiles para cámaras, luces, ropa, guantes o comida para la ruta:
+
+- **Decathlon City**, C/ Emilio Arrieta, 2. En pleno centro, más pequeña, con taller.
+- **Decathlon Pamplona**, Avda. de Guipúzcoa, en Berriozar. La grande, con taller y más surtido.
+- **Forum Sport**, en los centros comerciales [Itaroa](https://www.forumsport.com/es-es/tiendas/forum-sport-itaroa-huarte) (Huarte), Galaria (Cordovilla) e Iruña (carretera de San Sebastián).
+
+### Si se rompe algo en fin de semana
+
+**Casi todos los talleres cierran el sábado y el domingo.** El sábado suelen abrir Decathlon, Forum Sport y, solo por la mañana, Ciclos Martín en la C/ Ermitagaña. El domingo, cuenta con las estaciones de reparación gratuitas de aquí abajo.
+
+Si llegas un viernes, pasa por el taller esa misma tarde. En temporada alta, llama antes para pedir hueco.
 
 ## Estaciones de reparación gratuitas
 
