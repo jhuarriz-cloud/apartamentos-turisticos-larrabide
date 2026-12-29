@@ -175,6 +175,54 @@ Los mercados de Pamplona son otra opción interesante para conocer los productos
 Además de encontrar productos frescos, visitar un mercado puede ser una buena forma de descubrir ingredientes y productos locales que forman parte de la cocina navarra.
 </p>
 
+<p>
+Cerca de los Apartamentos Turísticos Larrabide tienes dos mercados municipales. Son muy prácticos si vas a cocinar en el apartamento o quieres llevarte algún producto de Navarra.
+</p>
+
+<h3>Mercado del Ensanche</h3>
+
+<div class="guia-destacado">
+
+<p>
+<strong>C/ Amaya, 15 · Segundo Ensanche</strong>
+</p>
+
+<p>
+Es el mercado municipal más grande de Pamplona. Tiene fruta y verdura, carne, pescado, quesos, pan, encurtidos y vinos.
+</p>
+
+<p>
+<strong>Horario:</strong> de lunes a sábado, de 8:30 a 14:30. Los viernes abre también de 17:00 a 20:00.
+</p>
+
+<p class="tienda-botones"><a href="tel:+34948230861" aria-label="Llamar al Mercado del Ensanche">📞 948 23 08 61</a><a href="https://www.mercadodelensanche.com/" target="_blank" rel="noopener" aria-label="Web del Mercado del Ensanche">🌐 Web</a></p>
+
+</div>
+
+<h3>Mercado de Santo Domingo</h3>
+
+<div class="guia-destacado">
+
+<p>
+<strong>C/ Mercado, s/n · Casco Antiguo</strong>
+</p>
+
+<p>
+Es el más antiguo de la ciudad. Está junto al Ayuntamiento, al lado del inicio del recorrido del encierro, así que es fácil combinarlo con la visita al Casco Viejo. Tiene puestos de producto fresco y una cafetería.
+</p>
+
+<p>
+<strong>Horario:</strong> de lunes a sábado, de 8:00 a 14:30. Los viernes y las vísperas de festivo abre también de 17:00 a 20:00.
+</p>
+
+<p class="tienda-botones"><a href="tel:+34948221858" aria-label="Llamar al Mercado de Santo Domingo">📞 948 22 18 58</a><a href="https://www.pamplona.es/entidades/mercado-de-santo-domingo" target="_blank" rel="noopener" aria-label="Información del Mercado de Santo Domingo">🌐 Información</a></p>
+
+</div>
+
+<p>
+Los horarios pueden cambiar en festivos y en San Fermín. Si vas a ir expresamente, confírmalos antes por teléfono.
+</p>
+
 </section>
 
 <section>
