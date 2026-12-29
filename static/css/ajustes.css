@@ -283,3 +283,23 @@ header .menu a {
     border: 0;
     border-top: 1px solid #e4ded6;
 }
+
+/* Cicloturismo: cabecera de la página */
+.cycling-hero {
+    padding: 56px 0 72px;
+}
+
+.cycling-hero .eyebrow {
+    color: #855d2b;
+}
+
+.cycling-hero .cycling-intro {
+    max-width: 700px;
+    margin: 1rem 0 1.8rem;
+}
+
+.cycling-hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
