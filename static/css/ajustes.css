@@ -307,3 +307,7 @@ header .menu a {
 .page-section section h3 {
     margin-top: 1.6rem;
 }
+
+.pamplona-guia > h2 + .pamplona-guia-grid {
+    margin-top: 28px;
+}
