@@ -45,6 +45,11 @@ jobs:
         continue-on-error: true
         run: python scripts/actualizar_eventos.py
 
+      - name: Actualizar eventos de Navarra Arena
+        id: arena
+        continue-on-error: true
+        run: python scripts/actualizar_eventos_navarra_arena.py
+
       - name: Actualizar conciertos de Baluarte
         id: conciertos
         continue-on-error: true
@@ -60,7 +65,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add content/pamplona/eventos content/pamplona/conciertos content/pamplona/congresos
+          git add content/pamplona/eventos content/pamplona/conciertos content/pamplona/congresos data
 
           if git diff --cached --quiet; then
             echo "No hay cambios en las agendas."
@@ -71,8 +76,14 @@ jobs:
           git pull --rebase --autostash origin main
           git push origin HEAD:main
 
+      # La web del Ayuntamiento no responde a GitHub desde el 24/12/2026:
+      # solo se deja un aviso, sin dar por fallida toda la actualización
+      - name: Avisar si no responde el Ayuntamiento
+        if: steps.eventos.outcome == 'failure'
+        run: echo "::warning::La agenda del Ayuntamiento no responde. Se mantiene la anterior."
+
       - name: Avisar si ha fallado alguna agenda
-        if: steps.eventos.outcome == 'failure' || steps.conciertos.outcome == 'failure' || steps.congresos.outcome == 'failure'
+        if: steps.arena.outcome == 'failure' || steps.conciertos.outcome == 'failure' || steps.congresos.outcome == 'failure'
         run: |
-          echo "::error::Eventos: ${{ steps.eventos.outcome }} | Conciertos: ${{ steps.conciertos.outcome }} | Congresos: ${{ steps.congresos.outcome }}"
+          echo "::error::Navarra Arena: ${{ steps.arena.outcome }} | Conciertos: ${{ steps.conciertos.outcome }} | Congresos: ${{ steps.congresos.outcome }}"
           exit 1

@@ -311,3 +311,28 @@ header .menu a {
 .pamplona-guia > h2 + .pamplona-guia-grid {
     margin-top: 28px;
 }
+
+/* Eventos: agendas separadas por origen */
+.eventos-titulo {
+    margin: 2.4rem 0 .8rem;
+}
+
+.eventos-nota {
+    margin-bottom: 1.4rem;
+}
+
+.evento-card h3 {
+    font-size: 1.25rem;
+    margin-bottom: .3rem;
+}
+
+.evento-subtitulo {
+    color: #666;
+    margin-bottom: .6rem;
+}
+
+.eventos-enlaces {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}

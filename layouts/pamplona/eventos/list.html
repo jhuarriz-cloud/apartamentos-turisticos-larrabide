@@ -8,31 +8,56 @@
   {{- with findRESubmatch `finalización:</strong>\s*(\d{4}/\d{2}/\d{2})` . 1 }}{{ $fin = index . 0 1 }}{{ end -}}
   {{- if or (eq $fin "") (ge $fin $hoy) }}{{ $vigentes = $vigentes | append . }}{{ end -}}
 {{- end -}}
+{{- /* Eventos de Navarra Arena: data/navarra_arena.json, actualizado cada día */ -}}
+{{- $hoyISO := now.Format "2006-01-02" -}}
+{{- $arena := where (hugo.Data.navarra_arena | default slice) "fin" "ge" $hoyISO -}}
 <section class="page-section">
     <div class="container">
 
         <h1>{{ .Title }}</h1>
 
-        {{ if $vigentes }}
-
         <p class="intro">Consulta algunos de los próximos eventos y actividades que puedes disfrutar durante tu estancia en Pamplona.</p>
+
+        {{ with $arena }}
+        <h2 class="eventos-titulo">Próximos eventos en Navarra Arena</h2>
+
+        <p class="eventos-nota">Conciertos, deporte y espectáculos <a href="/pamplona/navarra-arena/">a unos 20 minutos a pie de los apartamentos</a>. Confirma la fecha y el horario en la web oficial antes de comprar.</p>
+
+        <div class="eventos-lista">
+        {{ range . }}
+            <article class="evento-card">
+                <div class="evento-card-content">
+                    <h3>{{ .titulo }}</h3>
+                    {{ with .subtitulo }}<p class="evento-subtitulo">{{ . }}</p>{{ end }}
+                    <div class="evento-datos">
+                        <span class="evento-fecha">{{ partial "fecha-evento.html" . }}</span>
+                        {{ with .hora }}<span class="evento-separador">·</span><span class="evento-hora">{{ . }} h</span>{{ end }}
+                    </div>
+                    <a class="evento-boton" href="{{ .url }}" target="_blank" rel="noopener" aria-label="Información y entradas: {{ .titulo }}">Información y entradas</a>
+                </div>
+            </article>
+        {{ end }}
+        </div>
+        {{ end }}
+
+        <h2 class="eventos-titulo">Agenda del Ayuntamiento</h2>
+
+        {{ if $vigentes }}
 
         {{ with findRE `Información actualizada el [^*]+` .RawContent 1 }}<p class="actualizacion">{{ index . 0 }}</p>{{ end }}
 
         <div class="eventos-lista">
-        {{ range $vigentes }}{{ $.RenderString (dict "display" "block") . }}{{ end }}
+        {{ range $vigentes }}{{ $.RenderString (dict "display" "block") (replace . "## " "### ") }}{{ end }}
         </div>
 
-        {{ else }}
-
-        <p class="intro">Estamos esperando nuevos eventos de la agenda municipal. Mientras tanto, puedes ver la programación en la web del Ayuntamiento o los próximos conciertos en Baluarte.</p>
-
-        <p class="intro">
-            <a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">Ver la agenda oficial</a>
-            <a class="evento-boton" href="/pamplona/conciertos/">Ver conciertos</a>
-        </p>
-
         {{ end }}
+
+        <p class="eventos-nota">El Ayuntamiento publica en su web la programación completa de talleres, exposiciones y actividades de la ciudad.</p>
+
+        <p class="eventos-enlaces">
+            <a class="evento-boton" href="https://www.pamplona.es/actualidad/eventos" target="_blank" rel="noopener">Ver la agenda oficial</a>
+            <a class="evento-boton" href="/pamplona/conciertos/">Conciertos en Baluarte</a>
+        </p>
 
     </div>
 </section>

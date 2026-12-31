@@ -1,0 +1,6 @@
+{{- $meses := slice "enero" "febrero" "marzo" "abril" "mayo" "junio" "julio" "agosto" "septiembre" "octubre" "noviembre" "diciembre" -}}
+{{- $i := time.AsTime .inicio -}}{{- $f := time.AsTime .fin -}}
+{{- $mi := index $meses (sub (int $i.Month) 1) -}}{{- $mf := index $meses (sub (int $f.Month) 1) -}}
+{{- if eq .inicio .fin -}}{{ $i.Day }} de {{ $mi }} de {{ $i.Year }}
+{{- else if and (eq $i.Month $f.Month) (eq $i.Year $f.Year) -}}Del {{ $i.Day }} al {{ $f.Day }} de {{ $mf }} de {{ $f.Year }}
+{{- else -}}Del {{ $i.Day }} de {{ $mi }} al {{ $f.Day }} de {{ $mf }} de {{ $f.Year }}{{- end -}}
