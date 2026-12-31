@@ -1,0 +1,16 @@
+name: Prueba de conexión agenda
+on:
+  push:
+    branches: [prueba-agenda]
+permissions:
+  contents: read
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install -q requests beautifulsoup4
+          python scripts/actualizar_eventos_navarra_arena.py
+          echo JSONB64 $(base64 -w0 data/navarra_arena.json)
