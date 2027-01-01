@@ -60,7 +60,7 @@ Son aparcamientos municipales al aire libre, abiertos las 24 horas. <strong>Las 
 No se reserva plaza y a veces se llenan, así que ten prevista la otra opción.
 </p>
 
-<p class="tienda-botones"><a href="https://www.google.com/maps/search/?api=1&amp;query=Aparcamiento+disuasorio+Lezkairu+Pamplona&amp;query_place_id=ChIJYw__MQCTUA0RLeV-JjYrzvI" target="_blank" rel="noopener" aria-label="Ver en el mapa el aparcamiento de Lezkairu">📍 Lezkairu</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Aparcamiento+disuasorio+Arrosad%C3%ADa+Pamplona&amp;query_place_id=ChIJPSaHcYWTUA0RosChtGX-zgk" target="_blank" rel="noopener" aria-label="Ver en el mapa el aparcamiento de Arrosadía">📍 Arrosadía</a></p>
+<p class="tienda-botones"><a href="https://www.google.com/maps/search/?api=1&amp;query=Aparcamiento+disuasorio+Lezkairu+Pamplona&amp;query_place_id=ChIJYw__MQCTUA0RLeV-JjYrzvI" target="_blank" rel="noopener" aria-label="Ver en el mapa el aparcamiento de Lezkairu">📍 Lezkairu</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Aparcamiento+disuasorio+Arrosad%C3%ADa+Pamplona&amp;query_place_id=ChIJPSaHcYWTUA0RosChtGX-zgk" target="_blank" rel="noopener" aria-label="Ver en el mapa el aparcamiento de Arrosadía">📍 Arrosadía</a><a href="https://www.pamplona.es/temas/seguridad-ciudadana-y-convivencia/aparcamientos/plazas-libres-aparcamientos" target="_blank" rel="noopener" aria-label="Ver las plazas libres en la web del Ayuntamiento">🅿️ Plazas libres</a></p>
 
 </div>
 

@@ -336,3 +336,7 @@ header .menu a {
     flex-wrap: wrap;
     gap: 12px;
 }
+
+#aparcar {
+    scroll-margin-top: 110px;
+}
