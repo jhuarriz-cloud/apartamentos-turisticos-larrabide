@@ -45,7 +45,7 @@ El Casco Viejo está a unos 15 minutos a pie. Aquí tienes [qué ver en Pamplona
 ## Información práctica
 
 - **Entrada autónoma con código.** El horario de entrada y salida y las condiciones para esas fechas aparecen al reservar.
-- **Aparcamiento:** los apartamentos no tienen plaza de aparcamiento.
+- **Aparcamiento:** los apartamentos no tienen plaza de aparcamiento. Mira [dónde aparcar cerca](/pamplona/como-llegar/#aparcar).
 - **Mascotas:** no se admiten.
 - **Dirección:** C/ Larrabide, 3 bis, 31005 Pamplona. [Ver en Google Maps](https://maps.app.goo.gl/2n5KXxqY9M4p1R1f9)
 

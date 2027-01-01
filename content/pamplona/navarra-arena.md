@@ -43,7 +43,7 @@ Si te quedas a pasar el día, mira nuestras guías de [qué ver en Pamplona](/pa
 - **Entrada autónoma con código:** no hay que quedar con nadie para recoger llaves. El horario de entrada y salida aparece al reservar.
 - **Estancia mínima:** una noche.
 - **Estancias largas:** aplicamos descuentos.
-- **Aparcamiento:** los apartamentos no tienen plaza de aparcamiento.
+- **Aparcamiento:** los apartamentos no tienen plaza de aparcamiento. Mira [dónde aparcar cerca](/pamplona/como-llegar/#aparcar).
 - **Mascotas:** no se admiten.
 - **Dirección:** C/ Larrabide, 3 bis, 31005 Pamplona. [Ver en Google Maps](https://maps.app.goo.gl/2n5KXxqY9M4p1R1f9)
 

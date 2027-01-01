@@ -36,6 +36,60 @@ Si viajas en coche, te recomendamos consultar previamente las opciones de aparca
 
 </section>
 
+<section id="aparcar">
+
+<h2>Dónde aparcar cerca de los apartamentos</h2>
+
+<p>
+Los apartamentos no tienen plaza de aparcamiento. Si vienes varios días, por ejemplo a un congreso, tienes estas dos opciones a unos 10 minutos a pie.
+</p>
+
+<h3>La más económica: aparcamientos disuasorios</h3>
+
+<div class="guia-destacado">
+
+<p>
+<strong>Lezkairu</strong> (C/ Soto de Lezkairu) y <strong>Arrosadía</strong> (C/ Sebastián Albero)
+</p>
+
+<p>
+Son aparcamientos municipales al aire libre, abiertos las 24 horas. <strong>Las primeras 24 horas son gratis</strong> y después se pagan entre 3 y 5 € al día, aproximadamente. Una cámara lee la matrícula al entrar. Si pasas de 24 horas, paga en el cajero antes de salir.
+</p>
+
+<p>
+No se reserva plaza y a veces se llenan, así que ten prevista la otra opción.
+</p>
+
+<p class="tienda-botones"><a href="https://www.google.com/maps/search/?api=1&amp;query=Aparcamiento+disuasorio+Lezkairu+Pamplona&amp;query_place_id=ChIJYw__MQCTUA0RLeV-JjYrzvI" target="_blank" rel="noopener" aria-label="Ver en el mapa el aparcamiento de Lezkairu">📍 Lezkairu</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Aparcamiento+disuasorio+Arrosad%C3%ADa+Pamplona&amp;query_place_id=ChIJPSaHcYWTUA0RosChtGX-zgk" target="_blank" rel="noopener" aria-label="Ver en el mapa el aparcamiento de Arrosadía">📍 Arrosadía</a></p>
+
+</div>
+
+<h3>A cubierto y con plaza garantizada: parking Carlos III</h3>
+
+<div class="guia-destacado">
+
+<p>
+<strong>Avenida Carlos III</strong> · Segundo Ensanche
+</p>
+
+<p>
+Es un parking subterráneo en pleno Ensanche. Para estancias de más de un día tiene un <strong>bono de tiempo</strong>, de unos 16 € por cada 24 horas, con plaza garantizada. Puedes entrar y salir con el coche las veces que quieras.
+</p>
+
+<p>
+Altura máxima: 2,10 m. Pide el bono y confirma el precio directamente con el parking.
+</p>
+
+<p class="tienda-botones"><a href="tel:+34948241222" aria-label="Llamar al parking Carlos III">📞 948 24 12 22</a><a href="https://parkingpamplona.com/aparcamiento-en-carlos-iii/" target="_blank" rel="noopener" aria-label="Web del parking Carlos III">🌐 Web</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Parking+Carlos+III+Pamplona&amp;query_place_id=ChIJZ5WwiP-SUA0RfJkXRkowWMc" target="_blank" rel="noopener" aria-label="Ver en el mapa el parking Carlos III">📍 Mapa</a></p>
+
+</div>
+
+<p>
+Los precios son orientativos y estos aparcamientos no dependen de nosotros. En San Fermín cambian las tarifas y las condiciones, y los disuasorios no tienen el primer día gratis.
+</p>
+
+</section>
+
 <section>
 
 <h2>Cómo llegar a Pamplona en tren</h2>
